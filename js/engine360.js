@@ -1597,7 +1597,7 @@
   let activeScCatFilter = "all";
   let lastRadarKey = "";
   let selectedStopNums = [];
-  let routeAutoSelected = true;
+  let routeAutoSelected = false;
   let routeReverseOrder = false;
   let routeTravelMode = "driving";
   let rdlSyncUiCallback = null;
@@ -1624,11 +1624,17 @@
   }
 
   function buildGoogleMapsSearchUrl(pt) {
-    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(getPointGoogleQuery(pt))}`;
+    const pid = pt && pt.googlePlaceId ? `&query_place_id=${encodeURIComponent(pt.googlePlaceId)}` : "";
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(getPointGoogleQuery(pt))}${pid}`;
   }
 
   function buildGoogleMapsDirUrl(pt) {
-    return `https://www.google.com/maps/dir/?api=1&travelmode=${routeTravelMode}&destination=${encodeURIComponent(getPointGoogleQuery(pt))}`;
+    const pid = pt && pt.googlePlaceId ? `&destination_place_id=${encodeURIComponent(pt.googlePlaceId)}` : "";
+    return `https://www.google.com/maps/dir/?api=1&travelmode=${routeTravelMode}&destination=${encodeURIComponent(getPointGoogleQuery(pt))}${pid}`;
+  }
+
+  function renderAnimatedSelectToggleHTML(num, inRoute) {
+    return `<button type="button" class="route-select-toggle ${inRoute ? "is-selected" : ""}" data-stop-num="${num}" aria-pressed="${inRoute ? "true" : "false"}" title="${inRoute ? "Remover da Minha Rota" : "Adicionar à Minha Rota"}"><svg viewBox="0 0 24 24" class="route-select-svg" aria-hidden="true"><path class="route-check-path" d="M5.5 12.5 L10 17 L18.5 7.5" /><path class="route-plus-v" d="M12 7 L12 17" /><path class="route-plus-h" d="M7 12 L17 12" /></svg></button>`;
   }
 
   function getAllRotaPointsRaw() {
@@ -1724,7 +1730,7 @@
         <div class="sc-route-bar-title">
           <span>🗺️ Minha Rota (${pts.length} ${pts.length === 1 ? "parada" : "paradas"})</span>
         </div>
-        <div class="sc-route-bar-preview">${pts.length ? previewNames : "Marque os lugares que deseja visitar (hospedagem, gastronomia, atrativos...)"}</div>
+        <div class="sc-route-bar-preview">${pts.length ? previewNames : "Toque em + ao lado dos lugares desejados para montar sua rota (ou clique em ✓ Área)"}</div>
       </div>
       <div class="sc-route-bar-actions">
         ${exportHtml}
@@ -1746,7 +1752,7 @@
       if (act === "select-area") {
         const areaPts = typeof getAreaPts === "function" ? getAreaPts() : getAllRotaPointsRaw();
         selectedStopNums = areaPts.map(p => Number(p.num));
-        routeAutoSelected = true;
+        routeAutoSelected = false;
         syncAllRouteBuildersUI();
       } else if (act === "clear") {
         selectedStopNums = [];
@@ -1796,10 +1802,19 @@
     }
     const sidebar = document.getElementById("scMapPointsSidebar");
     if (sidebar) {
-      sidebar.querySelectorAll(".sc-stop-check[data-stop-num]").forEach(cb => {
-        cb.checked = isPointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+      sidebar.querySelectorAll(".route-select-toggle[data-stop-num]").forEach(btn => {
+        const inR = isPointInCustomRoute(Number(btn.getAttribute("data-stop-num")));
+        btn.classList.toggle("is-selected", inR);
+        btn.setAttribute("aria-pressed", inR ? "true" : "false");
+        const rowWrap = btn.closest(".sc-sidebar-item");
+        if (rowWrap) rowWrap.classList.toggle("is-in-route", inR);
       });
     }
+    document.querySelectorAll(".sc-route-bar-title").forEach(el => {
+      el.classList.remove("is-bumped");
+      void el.offsetWidth;
+      el.classList.add("is-bumped");
+    });
     if (state.leafletMarkers) {
       const allPts = getAllRotaPointsRaw();
       Object.entries(state.leafletMarkers).forEach(([numStr, marker]) => {
@@ -1856,6 +1871,13 @@
     ];
     const catById = {};
     categories.forEach(c => { catById[c.id] = c; });
+    if (categoryBar && categories.length) {
+      categoryBar.innerHTML = [
+        `<button type="button" class="rdl-nav-link active" data-cat="all">Todos (${rotaData.points.length})</button>`,
+        ...categories.map(c => `<button type="button" class="rdl-nav-link" data-cat="${c.id}">${c.label}</button>`)
+      ].join("");
+      delete categoryBar.dataset.bound;
+    }
 
     if (introLead) introLead.textContent = rotaData.introText || "";
     if (creditsFooter) creditsFooter.textContent = rotaData.credits || "";
@@ -2235,27 +2257,30 @@
               </span>
               <span class="rdl-cat-col-count">${colPts.length}</span>
             </div>
-            ${colPts.map(p => `
-              <div class="rdl-dir-item">
-                <label class="rdl-dir-check-wrap" title="Incluir ou remover da Minha Rota">
-                  <input type="checkbox" class="rdl-stop-check" data-stop-num="${p.num}" ${isPointInCustomRoute(p.num) ? "checked" : ""} />
-                </label>
+            ${colPts.map(p => {
+              const inR = isPointInCustomRoute(p.num);
+              return `
+              <div class="rdl-dir-item ${inR ? "is-in-route" : ""}">
+                <div class="rdl-dir-check-wrap">
+                  ${renderAnimatedSelectToggleHTML(p.num, inR)}
+                </div>
                 <button type="button" class="rdl-dir-row ${p.num === selectedNum ? "active" : ""}" data-card-num="${p.num}">
                   <span class="rdl-dir-pin" style="background:${cat.color};">${p.num}</span>
                   <span class="rdl-dir-text">
-                    <strong class="rdl-dir-name">${p.name}${p.sceneId ? '<span class="rdl-dir-360-tag">360°</span>' : ""}</strong>
+                    <strong class="rdl-dir-name">${p.name}${p.sceneId ? '<span class="rdl-dir-360-tag">360°</span>' : ""}${inR ? '<span class="route-pill-tag">Na rota ✓</span>' : ""}</strong>
                     <span class="rdl-dir-hours">${p.atendimento}</span>
                   </span>
                 </button>
               </div>
-            `).join("")}
+              `;
+            }).join("")}
           </div>
         `;
       }).join("");
 
-      listBox.querySelectorAll(".rdl-stop-check[data-stop-num]").forEach(cb => {
-        cb.addEventListener("change", () => {
-          togglePointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+      listBox.querySelectorAll(".route-select-toggle[data-stop-num]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          togglePointInCustomRoute(Number(btn.getAttribute("data-stop-num")));
         });
       });
 
@@ -2272,8 +2297,23 @@
     rdlSyncUiCallback = () => {
       const bar = document.getElementById("rdlCustomRouteBar");
       if (bar) renderCustomRouteBarContents(bar, getRdlVisibleAreaPts().length);
-      listBox.querySelectorAll(".rdl-stop-check[data-stop-num]").forEach(cb => {
-        cb.checked = isPointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+      listBox.querySelectorAll(".route-select-toggle[data-stop-num]").forEach(btn => {
+        const inR = isPointInCustomRoute(Number(btn.getAttribute("data-stop-num")));
+        btn.classList.toggle("is-selected", inR);
+        btn.setAttribute("aria-pressed", inR ? "true" : "false");
+        const wrap = btn.closest(".rdl-dir-item");
+        if (wrap) {
+          wrap.classList.toggle("is-in-route", inR);
+          const nameEl = wrap.querySelector(".rdl-dir-name");
+          if (nameEl) {
+            const oldTag = nameEl.querySelector(".route-pill-tag");
+            if (inR && !oldTag) {
+              nameEl.insertAdjacentHTML("beforeend", '<span class="route-pill-tag">Na rota ✓</span>');
+            } else if (!inR && oldTag) {
+              oldTag.remove();
+            }
+          }
+        }
       });
       const detailRouteBtn = detailBox ? detailBox.querySelector("#btnRdlToggleRouteStop") : null;
       if (detailRouteBtn) {
@@ -2284,9 +2324,7 @@
       }
     };
 
-    if (routeAutoSelected && selectedStopNums.length === 0) {
-      selectedStopNums = getRdlVisibleAreaPts().map(p => Number(p.num));
-    }
+
 
     function selectRotaPoint(num, scrollCard) {
       const point = rotaData.points.find(pt => pt.num === num);
@@ -2337,9 +2375,7 @@
         chip.addEventListener("click", () => {
           currentRegion = chip.getAttribute("data-region") || "all";
           filterBar.querySelectorAll("[data-region]").forEach(c => c.classList.toggle("active", c === chip));
-          if (routeAutoSelected) {
-            selectedStopNums = getRdlVisibleAreaPts().map(p => Number(p.num));
-          }
+
           renderPointsCards();
           updateDioramaPinStates();
           syncAllRouteBuildersUI();
@@ -2537,12 +2573,12 @@
       ${pts.map(pt => {
         const numClass = pt.sceneId ? "is-360" : `cat-${pt.category || "atrativos"}`;
         const activeClass = pt.num === selectedNum ? "active" : "";
-        const checkedAttr = isPointInCustomRoute(pt.num) ? "checked" : "";
+        const inR = isPointInCustomRoute(pt.num);
         return `
-          <div class="sc-sidebar-item ${activeClass}">
-            <label class="sc-stop-check-wrap" title="Incluir ou remover da Minha Rota">
-              <input type="checkbox" class="sc-stop-check" data-stop-num="${pt.num}" ${checkedAttr} />
-            </label>
+          <div class="sc-sidebar-item ${activeClass} ${inR ? "is-in-route" : ""}">
+            <div class="sc-stop-check-wrap">
+              ${renderAnimatedSelectToggleHTML(pt.num, inR)}
+            </div>
             <button type="button" class="sc-sidebar-focus-btn" data-map-pt-num="${pt.num}">
               <span class="sc-sidebar-num ${numClass}">${pt.num}</span>
               <span class="sc-sidebar-info">
@@ -2555,9 +2591,9 @@
       }).join("")}
     `;
 
-    sidebar.querySelectorAll(".sc-stop-check[data-stop-num]").forEach(cb => {
-      cb.addEventListener("change", () => {
-        togglePointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+    sidebar.querySelectorAll(".route-select-toggle[data-stop-num]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        togglePointInCustomRoute(Number(btn.getAttribute("data-stop-num")));
       });
     });
 
@@ -2672,12 +2708,7 @@
     const focusPts = getRotaPointsForMap(activeScMapFilter, activeScCatFilter);
     const mapPts = activeScMapFilter === "pano360" ? allPts : focusPts;
 
-    if (routeAutoSelected) {
-      const autoBasePts = activeScMapFilter === "pano360"
-        ? getAreaPointsForSelection("all")
-        : focusPts;
-      selectedStopNums = autoBasePts.map(p => Number(p.num));
-    }
+
 
     ensureSatelliteCustomBars();
     renderMapSidebar(activeScMapFilter === "pano360" ? allPts : focusPts, null);

@@ -1900,6 +1900,7 @@ body.satellite-split-open .gmaps-icon-btn {
 .rdl-teardrop-pin.cat-compras { background: #6d28d9; }
 .rdl-teardrop-pin.cat-gastronomia { background: #f59e0b; }
 .rdl-teardrop-pin.cat-hospedagem { background: #dc2626; }
+.rdl-teardrop-pin.cat-clubes { background: #0284c7; }
 .rdl-teardrop-pin.cat-cachoeiras { background: #0284c7; }
 .rdl-teardrop-pin.cat-geossitios { background: #0f766e; }
 .rdl-teardrop-pin.cat-trilhas { background: #d97706; }
@@ -1969,6 +1970,7 @@ body.satellite-split-open .gmaps-icon-btn {
 .rdl-map-pin-btn.cat-compras { background: #6d28d9; }
 .rdl-map-pin-btn.cat-gastronomia { background: #d97706; }
 .rdl-map-pin-btn.cat-hospedagem { background: #dc2626; }
+.rdl-map-pin-btn.cat-clubes { background: #0284c7; }
 
 .rdl-map-pin-btn.has-360 {
   box-shadow: 0 0 0 2px #fde047, 0 2px 6px rgba(0, 0, 0, 0.75);
@@ -2101,7 +2103,7 @@ body.satellite-split-open .gmaps-icon-btn {
 
 .rdl-enxaimel-columns {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   align-items: start;
 }
@@ -2239,6 +2241,7 @@ body.satellite-split-open .gmaps-icon-btn {
 .rdl-list-badge.cat-compras { background: #6d28d9; }
 .rdl-list-badge.cat-gastronomia { background: #d97706; }
 .rdl-list-badge.cat-hospedagem { background: #dc2626; }
+.rdl-list-badge.cat-clubes { background: #0284c7; }
 .rdl-list-badge.cat-cachoeiras { background: #0284c7; }
 .rdl-list-badge.cat-geossitios { background: #0f766e; }
 .rdl-list-badge.cat-trilhas { background: #d97706; }
@@ -2647,6 +2650,10 @@ body.satellite-split-open .bottom-left-ecosystem-bar {
 .gsat-num-pin.cat-hospedagem,
 .sc-sidebar-num.cat-hospedagem {
   background: #dc2626;
+}
+.gsat-num-pin.cat-clubes,
+.sc-sidebar-num.cat-clubes {
+  background: #0284c7;
 }
 
 .gsat-num-pin.cat-geossitios,
@@ -3161,6 +3168,129 @@ body.theme-cachoeiras .sc-filter-btn.active {
 }
 
 /* ============================================================================
+ * ANIMACOES E CONTROLES DE SELECAO DA ROTA PERSONALIZADA
+ * ============================================================================ */
+@keyframes routeSelectPop {
+  0% { transform: scale(0.82); }
+  55% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+@keyframes routeBadgeBump {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+.route-select-toggle {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border-radius: 999px;
+  border: 1.8px solid rgba(15, 23, 42, 0.25);
+  background: rgba(255, 255, 255, 0.88);
+  color: #475569;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+#scMapModal .route-select-toggle,
+body.theme-cachoeiras .route-select-toggle {
+  border-color: rgba(148, 163, 184, 0.45);
+  background: rgba(15, 23, 42, 0.68);
+  color: #cbd5e1;
+}
+.route-select-toggle:hover {
+  transform: scale(1.1);
+  border-color: #22c55e;
+  color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.18);
+}
+.route-select-toggle.is-selected,
+#scMapModal .route-select-toggle.is-selected,
+body.theme-cachoeiras .route-select-toggle.is-selected {
+  animation: routeSelectPop 0.34s cubic-bezier(0.34, 1.56, 0.64, 1);
+  border-color: #22c55e;
+  background: linear-gradient(135deg, #22c55e, #0f766e);
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(22, 163, 74, 0.38), 0 0 0 3px rgba(34, 197, 94, 0.22);
+}
+.route-select-svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.route-plus-v, .route-plus-h {
+  transition: transform 0.2s ease, opacity 0.18s ease;
+  transform-origin: center;
+}
+.route-select-toggle.is-selected .route-plus-v,
+.route-select-toggle.is-selected .route-plus-h {
+  opacity: 0;
+  transform: scale(0.2);
+}
+.route-check-path {
+  stroke-dasharray: 24;
+  stroke-dashoffset: 24;
+  transition: stroke-dashoffset 0.26s cubic-bezier(0.22, 1, 0.36, 1) 0.04s;
+}
+.route-select-toggle.is-selected .route-check-path {
+  stroke-dashoffset: 0;
+  stroke: #ffffff;
+}
+.rdl-dir-item {
+  border-radius: 10px;
+  padding: 2px 4px;
+  transition: background 0.22s ease, box-shadow 0.22s ease, transform 0.18s ease;
+}
+.rdl-dir-item.is-in-route {
+  background: rgba(240, 253, 244, 0.88);
+  box-shadow: inset 3px 0 0 #16a34a, 0 2px 8px rgba(22, 163, 74, 0.14);
+}
+body.theme-cachoeiras .rdl-dir-item.is-in-route {
+  background: rgba(6, 78, 59, 0.55);
+  box-shadow: inset 3px 0 0 #4ade80, 0 2px 10px rgba(16, 185, 129, 0.22);
+}
+.sc-sidebar-item.is-in-route {
+  background: rgba(20, 83, 45, 0.42);
+  border-color: rgba(74, 222, 128, 0.65);
+  box-shadow: inset 3px 0 0 #22c55e;
+}
+.route-pill-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #14532d;
+  font-size: 9.5px;
+  font-weight: 800;
+  vertical-align: middle;
+  animation: routeSelectPop 0.28s ease-out;
+}
+#scMapModal .route-pill-tag,
+body.theme-cachoeiras .route-pill-tag {
+  background: rgba(34, 197, 94, 0.25);
+  color: #86efac;
+  border: 1px solid rgba(74, 222, 128, 0.45);
+}
+.sc-route-bar-title.is-bumped {
+  animation: routeBadgeBump 0.3s ease-out;
+}
+.sc-route-export-btn {
+  transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.22s ease;
+}
+.sc-route-export-btn:not(.is-disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(22, 163, 74, 0.45);
+}
+
+/* ============================================================================
  * CONSTRUTOR DE ROTA PERSONALIZADA & EXPORTACAO GOOGLE MAPS REAL
  * ============================================================================ */
 .sc-cat-quick-bar {
@@ -3400,5 +3530,14 @@ body.theme-cachoeiras .rdl-custom-route-bar .sc-route-mini-btn {
   }
   .sc-route-bar-actions::-webkit-scrollbar {
     display: none;
+  }
+  .rdl-custom-route-bar .sc-route-bar-actions {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+  .rdl-custom-route-bar .sc-route-export-btn {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
   }
 }
