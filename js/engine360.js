@@ -1590,6 +1590,242 @@
   /**
    * Constrói o Mapa Cultural Turístico Interativo — Rota Lumiar (Pontos 1 a 26 com informações oficiais completas)
    */
+  // ===========================================================================
+  // MOTOR COMPARTILHADO DE ROTA PERSONALIZADA & GOOGLE MAPS REAL (SEM COORDENADAS)
+  // ===========================================================================
+  let activeScMapFilter = "pano360";
+  let activeScCatFilter = "all";
+  let lastRadarKey = "";
+  let selectedStopNums = [];
+  let routeAutoSelected = true;
+  let routeReverseOrder = false;
+  let routeTravelMode = "driving";
+  let rdlSyncUiCallback = null;
+  let getScVisibleAreaPtsFn = null;
+
+  function isRawCoordText(val) {
+    return typeof val === "string" && /^\s*-?\d+(?:\.\d+)?\s*,\s*-?\d+(?:\.\d+)?\s*$/.test(val);
+  }
+
+  function getPointGoogleQuery(pt) {
+    if (!pt) return "";
+    if (pt.googleQuery && !isRawCoordText(pt.googleQuery)) {
+      return pt.googleQuery;
+    }
+    const city = pt.municipio
+      ? String(pt.municipio).replace(/\s*↔\s*/g, ", ")
+      : ((pt.region || "").split("•")[1] || "Santa Catarina").trim();
+    const cleanName = String(pt.name || "").replace(/\s*\([^)]*\)/g, "").trim();
+    if (cleanName) {
+      return `${cleanName}, ${city} - SC`;
+    }
+    if (pt.endereco) return pt.endereco;
+    return `${pt.lat},${pt.lng}`;
+  }
+
+  function buildGoogleMapsSearchUrl(pt) {
+    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(getPointGoogleQuery(pt))}`;
+  }
+
+  function buildGoogleMapsDirUrl(pt) {
+    return `https://www.google.com/maps/dir/?api=1&travelmode=${routeTravelMode}&destination=${encodeURIComponent(getPointGoogleQuery(pt))}`;
+  }
+
+  function getAllRotaPointsRaw() {
+    return (window.ROTA_LUMIAR_DATA && Array.isArray(window.ROTA_LUMIAR_DATA.points))
+      ? window.ROTA_LUMIAR_DATA.points.filter(p => typeof p.lat === "number" && typeof p.lng === "number")
+      : [];
+  }
+
+  function isPointInCustomRoute(num) {
+    return selectedStopNums.includes(Number(num));
+  }
+
+  function getSelectedRoutePointsOrdered() {
+    const set = new Set(selectedStopNums.map(Number));
+    const ordered = getAllRotaPointsRaw().filter(p => set.has(Number(p.num)));
+    if (routeReverseOrder) ordered.reverse();
+    return ordered;
+  }
+
+  function buildCustomRouteExportSegments() {
+    const pts = getSelectedRoutePointsOrdered();
+    const seen = new Set();
+    const stops = [];
+    pts.forEach(pt => {
+      const q = getPointGoogleQuery(pt);
+      if (!q || seen.has(q)) return;
+      seen.add(q);
+      stops.push({ pt, query: q });
+    });
+    if (stops.length === 0) return [];
+    if (stops.length === 1) {
+      return [{
+        label: "🗺️ Traçar no Google Maps (1 local) ↗",
+        url: buildGoogleMapsDirUrl(stops[0].pt),
+        stops
+      }];
+    }
+    if (stops.length <= 10) {
+      const origin = stops[0].query;
+      const dest = stops[stops.length - 1].query;
+      const wps = stops.slice(1, -1).map(s => s.query);
+      const params = [
+        "api=1",
+        `travelmode=${routeTravelMode}`,
+        `origin=${encodeURIComponent(origin)}`
+      ];
+      if (wps.length > 0) params.push(`waypoints=${encodeURIComponent(wps.join("|"))}`);
+      params.push(`destination=${encodeURIComponent(dest)}`);
+      return [{
+        label: `🗺️ Exportar Rota no Google Maps (${stops.length} paradas) ↗`,
+        url: `https://www.google.com/maps/dir/?${params.join("&")}`,
+        stops
+      }];
+    }
+    const segs = [];
+    let part = 1;
+    for (let i = 0; i < stops.length - 1; i += 9) {
+      const chunk = stops.slice(i, i + 10);
+      if (chunk.length < 2) break;
+      const origin = chunk[0].query;
+      const dest = chunk[chunk.length - 1].query;
+      const wps = chunk.slice(1, -1).map(s => s.query);
+      const params = [
+        "api=1",
+        `travelmode=${routeTravelMode}`,
+        `origin=${encodeURIComponent(origin)}`
+      ];
+      if (wps.length > 0) params.push(`waypoints=${encodeURIComponent(wps.join("|"))}`);
+      params.push(`destination=${encodeURIComponent(dest)}`);
+      const endNum = Math.min(stops.length, i + chunk.length);
+      segs.push({
+        label: `🗺️ Google Maps Parte ${part} (${i + 1}–${endNum}) ↗`,
+        url: `https://www.google.com/maps/dir/?${params.join("&")}`,
+        stops: chunk
+      });
+      part++;
+    }
+    return segs;
+  }
+
+  function renderCustomRouteBarContents(barEl, areaPtsCount, areaLabel) {
+    if (!barEl) return;
+    const pts = getSelectedRoutePointsOrdered();
+    const segs = buildCustomRouteExportSegments();
+    const previewNames = pts.slice(0, 5).map(p => p.name).join(" → ") + (pts.length > 5 ? ` → +${pts.length - 5}` : "");
+    const modeLabel = routeTravelMode === "walking" ? "🥾 A pé / Trilha" : "🚗 Carro";
+    const exportHtml = segs.length > 0
+      ? segs.map(s => `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="sc-route-export-btn" title="Abrir caminho real no Google Maps com os locais escolhidos">${s.label}</a>`).join("")
+      : `<span class="sc-route-export-btn is-disabled">Selecione 1+ locais</span>`;
+
+    barEl.innerHTML = `
+      <div class="sc-route-bar-info">
+        <div class="sc-route-bar-title">
+          <span>🗺️ Minha Rota (${pts.length} ${pts.length === 1 ? "parada" : "paradas"})</span>
+        </div>
+        <div class="sc-route-bar-preview">${pts.length ? previewNames : "Marque os lugares que deseja visitar (hospedagem, gastronomia, atrativos...)"}</div>
+      </div>
+      <div class="sc-route-bar-actions">
+        ${exportHtml}
+        <button type="button" class="sc-route-mini-btn" data-route-act="select-area" title="Selecionar todos os ${areaPtsCount} pontos desta área/filtro">✓ Área (${areaPtsCount})</button>
+        <button type="button" class="sc-route-mini-btn" data-route-act="clear" title="Desmarcar todos para escolher do zero">Limpar</button>
+        <button type="button" class="sc-route-mini-btn" data-route-act="reverse" title="Inverter ordem do percurso">⇅ Inverter</button>
+        <button type="button" class="sc-route-mini-btn" data-route-act="mode" title="Alternar modo no Google Maps">${modeLabel}</button>
+      </div>
+    `;
+  }
+
+  function bindCustomRouteBarActions(barEl, getAreaPts) {
+    if (!barEl || barEl.dataset.routeBound) return;
+    barEl.dataset.routeBound = "true";
+    barEl.addEventListener("click", ev => {
+      const btn = ev.target.closest("[data-route-act]");
+      if (!btn) return;
+      const act = btn.getAttribute("data-route-act");
+      if (act === "select-area") {
+        const areaPts = typeof getAreaPts === "function" ? getAreaPts() : getAllRotaPointsRaw();
+        selectedStopNums = areaPts.map(p => Number(p.num));
+        routeAutoSelected = true;
+        syncAllRouteBuildersUI();
+      } else if (act === "clear") {
+        selectedStopNums = [];
+        routeAutoSelected = false;
+        syncAllRouteBuildersUI();
+      } else if (act === "reverse") {
+        routeReverseOrder = !routeReverseOrder;
+        syncAllRouteBuildersUI();
+      } else if (act === "mode") {
+        routeTravelMode = routeTravelMode === "driving" ? "walking" : "driving";
+        syncAllRouteBuildersUI();
+      }
+    });
+  }
+
+  function drawSelectedRouteOverlayOnMap() {
+    if (!state.leafletMap || typeof window.L === "undefined") return;
+    if (state.leafletSelectedRouteLayer) {
+      state.leafletSelectedRouteLayer.clearLayers();
+    } else {
+      state.leafletSelectedRouteLayer = window.L.layerGroup().addTo(state.leafletMap);
+    }
+    const pts = getSelectedRoutePointsOrdered();
+    if (pts.length < 2) return;
+    const coords = pts.map(p => [p.lat, p.lng]);
+    window.L.polyline(coords, {
+      color: "#052e16",
+      weight: 6.5,
+      opacity: 0.72,
+      dashArray: "9, 7",
+      interactive: false
+    }).addTo(state.leafletSelectedRouteLayer);
+    window.L.polyline(coords, {
+      color: "#4ade80",
+      weight: 3.5,
+      opacity: 0.96,
+      dashArray: "9, 7",
+      interactive: false
+    }).addTo(state.leafletSelectedRouteLayer);
+  }
+
+  function syncAllRouteBuildersUI() {
+    const scBar = document.getElementById("scCustomRouteBar");
+    if (scBar) {
+      const areaPts = typeof getScVisibleAreaPtsFn === "function" ? getScVisibleAreaPtsFn() : getAllRotaPointsRaw();
+      renderCustomRouteBarContents(scBar, areaPts.length);
+    }
+    const sidebar = document.getElementById("scMapPointsSidebar");
+    if (sidebar) {
+      sidebar.querySelectorAll(".sc-stop-check[data-stop-num]").forEach(cb => {
+        cb.checked = isPointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+      });
+    }
+    if (state.leafletMarkers) {
+      const allPts = getAllRotaPointsRaw();
+      Object.entries(state.leafletMarkers).forEach(([numStr, marker]) => {
+        const pt = allPts.find(p => Number(p.num) === Number(numStr));
+        if (pt && marker && marker.getPopup && marker.getPopup()) {
+          marker.setPopupContent(buildRotaPointGooglePopupHTML(pt));
+        }
+      });
+    }
+    drawSelectedRouteOverlayOnMap();
+    if (typeof rdlSyncUiCallback === "function") {
+      rdlSyncUiCallback();
+    }
+  }
+
+  function togglePointInCustomRoute(num) {
+    const n = Number(num);
+    routeAutoSelected = false;
+    if (selectedStopNums.includes(n)) {
+      selectedStopNums = selectedStopNums.filter(x => x !== n);
+    } else {
+      selectedStopNums.push(n);
+    }
+    syncAllRouteBuildersUI();
+  }
+
   function buildRioDaLuzIllustratedMap() {
     const mapBox = document.getElementById("rdlInteractiveMapBox");
     const listBox = document.getElementById("rdlInteractiveListBox");
@@ -1734,8 +1970,12 @@
       mapBox.classList.toggle("mode-diorama", isDiorama);
       mapBox.classList.toggle("mode-pdf", !isDiorama);
       mapBox.classList.toggle("zoomable", !isDiorama);
+      const zoomToolbar = document.getElementById("rdlZoomToolbar");
       if (pdfToolbar) {
-        pdfToolbar.style.display = isDiorama ? "none" : "flex";
+        pdfToolbar.style.display = "flex";
+      }
+      if (zoomToolbar) {
+        zoomToolbar.style.display = isDiorama ? "none" : "flex";
       }
 
       if (btnDiorama) btnDiorama.classList.toggle("active", isDiorama);
@@ -1874,11 +2114,27 @@
       });
     }
 
-    function buildGoogleMapsHref(p) {
-      if (typeof p.lat === "number" && typeof p.lng === "number") {
-        return `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`;
+    function getRdlVisibleAreaPts() {
+      return rotaData.points.filter(p => currentRegion === "all" || p.regionKey === currentRegion);
+    }
+
+    function ensureRdlRouteBar() {
+      const dirSec = document.getElementById("rdlDirectorySection");
+      if (!dirSec) return null;
+      let bar = document.getElementById("rdlCustomRouteBar");
+      if (!bar) {
+        bar = document.createElement("div");
+        bar.id = "rdlCustomRouteBar";
+        bar.className = "rdl-custom-route-bar";
+        dirSec.insertBefore(bar, listBox);
       }
-      return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.googleQuery || p.endereco)}`;
+      bindCustomRouteBarActions(bar, getRdlVisibleAreaPts);
+      renderCustomRouteBarContents(bar, getRdlVisibleAreaPts().length);
+      return bar;
+    }
+
+    function buildGoogleMapsHref(p) {
+      return buildGoogleMapsSearchUrl(p);
     }
 
     function renderSelectedDetail(p) {
@@ -1890,6 +2146,7 @@
       }
       detailBox.hidden = false;
       const gmapsHref = buildGoogleMapsHref(p);
+      const gdirHref = buildGoogleMapsDirUrl(p);
       const catInfo = catById[p.category] || categories[0];
       const contactLine = p.contatoUrl
         ? `<div><strong>Site / Facebook:</strong> <a href="${p.contatoUrl}" target="_blank" rel="noopener noreferrer">${p.contatoLabel || p.contatoUrl} ↗</a></div>`
@@ -1898,6 +2155,8 @@
       const tourBtn = p.sceneId
         ? `<button type="button" class="rdl-action-btn rdl-action-360" data-open-scene="${p.sceneId}">🌐 Ver Panorama 360° Aqui</button>`
         : "";
+      const inRoute = isPointInCustomRoute(p.num);
+      const routeToggleBtn = `<button type="button" class="rdl-action-btn rdl-action-route-toggle ${inRoute ? "is-in-route" : ""}" id="btnRdlToggleRouteStop" data-route-num="${p.num}">${inRoute ? "✓ Na Minha Rota (Remover)" : "➕ Incluir na Minha Rota"}</button>`;
 
       detailBox.innerHTML = `
         <button type="button" class="rdl-detail-close-btn" id="btnCloseRdlDetail" title="Fechar detalhes">✕</button>
@@ -1922,8 +2181,12 @@
         </div>
         <div class="rdl-detail-actions">
           <a href="${gmapsHref}" target="_blank" rel="noopener noreferrer" class="rdl-action-btn rdl-action-gmaps">
-            🗺️ Abrir no Google Maps ↗
+            🗺️ Ver Local no Google Maps ↗
           </a>
+          <a href="${gdirHref}" target="_blank" rel="noopener noreferrer" class="rdl-action-btn rdl-action-gmaps" style="background:#0f766e;">
+            🚗 Traçar Rota até Aqui ↗
+          </a>
+          ${routeToggleBtn}
           ${tourBtn}
         </div>
       `;
@@ -1935,6 +2198,12 @@
           renderSelectedDetail(null);
           updateDioramaPinStates();
           listBox.querySelectorAll("[data-card-num]").forEach(row => row.classList.remove("active"));
+        });
+      }
+      const routeBtn = detailBox.querySelector("#btnRdlToggleRouteStop");
+      if (routeBtn) {
+        routeBtn.addEventListener("click", () => {
+          togglePointInCustomRoute(Number(routeBtn.getAttribute("data-route-num")));
         });
       }
       const sceneBtn = detailBox.querySelector("[data-open-scene]");
@@ -1951,6 +2220,7 @@
         ? categories
         : categories.filter(c => c.id === currentCategory);
 
+      ensureRdlRouteBar();
       listBox.innerHTML = visibleCategories.map(cat => {
         const colPts = rotaData.points.filter(p =>
           (p.category || "atrativos") === cat.id &&
@@ -1966,17 +2236,28 @@
               <span class="rdl-cat-col-count">${colPts.length}</span>
             </div>
             ${colPts.map(p => `
-              <button type="button" class="rdl-dir-row ${p.num === selectedNum ? "active" : ""}" data-card-num="${p.num}">
-                <span class="rdl-dir-pin" style="background:${cat.color};">${p.num}</span>
-                <span class="rdl-dir-text">
-                  <strong class="rdl-dir-name">${p.name}${p.sceneId ? '<span class="rdl-dir-360-tag">360°</span>' : ""}</strong>
-                  <span class="rdl-dir-hours">${p.atendimento}</span>
-                </span>
-              </button>
+              <div class="rdl-dir-item">
+                <label class="rdl-dir-check-wrap" title="Incluir ou remover da Minha Rota">
+                  <input type="checkbox" class="rdl-stop-check" data-stop-num="${p.num}" ${isPointInCustomRoute(p.num) ? "checked" : ""} />
+                </label>
+                <button type="button" class="rdl-dir-row ${p.num === selectedNum ? "active" : ""}" data-card-num="${p.num}">
+                  <span class="rdl-dir-pin" style="background:${cat.color};">${p.num}</span>
+                  <span class="rdl-dir-text">
+                    <strong class="rdl-dir-name">${p.name}${p.sceneId ? '<span class="rdl-dir-360-tag">360°</span>' : ""}</strong>
+                    <span class="rdl-dir-hours">${p.atendimento}</span>
+                  </span>
+                </button>
+              </div>
             `).join("")}
           </div>
         `;
       }).join("");
+
+      listBox.querySelectorAll(".rdl-stop-check[data-stop-num]").forEach(cb => {
+        cb.addEventListener("change", () => {
+          togglePointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+        });
+      });
 
       listBox.querySelectorAll("[data-card-num]").forEach(row => {
         row.addEventListener("click", () => {
@@ -1986,6 +2267,25 @@
           }
         });
       });
+    }
+
+    rdlSyncUiCallback = () => {
+      const bar = document.getElementById("rdlCustomRouteBar");
+      if (bar) renderCustomRouteBarContents(bar, getRdlVisibleAreaPts().length);
+      listBox.querySelectorAll(".rdl-stop-check[data-stop-num]").forEach(cb => {
+        cb.checked = isPointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+      });
+      const detailRouteBtn = detailBox ? detailBox.querySelector("#btnRdlToggleRouteStop") : null;
+      if (detailRouteBtn) {
+        const dNum = Number(detailRouteBtn.getAttribute("data-route-num"));
+        const inR = isPointInCustomRoute(dNum);
+        detailRouteBtn.classList.toggle("is-in-route", inR);
+        detailRouteBtn.textContent = inR ? "✓ Na Minha Rota (Remover)" : "➕ Incluir na Minha Rota";
+      }
+    };
+
+    if (routeAutoSelected && selectedStopNums.length === 0) {
+      selectedStopNums = getRdlVisibleAreaPts().map(p => Number(p.num));
     }
 
     function selectRotaPoint(num, scrollCard) {
@@ -2037,8 +2337,12 @@
         chip.addEventListener("click", () => {
           currentRegion = chip.getAttribute("data-region") || "all";
           filterBar.querySelectorAll("[data-region]").forEach(c => c.classList.toggle("active", c === chip));
+          if (routeAutoSelected) {
+            selectedStopNums = getRdlVisibleAreaPts().map(p => Number(p.num));
+          }
           renderPointsCards();
           updateDioramaPinStates();
+          syncAllRouteBuildersUI();
         });
       });
     }
@@ -2111,31 +2415,82 @@
   }
 
   // ===========================================================================
-  // 6. MAPA GOOGLE SATÉLITE GEORREFERENCIADO + CONE DE VISÃO AO VIVO (RADAR 360°)
+  // 6. MAPA GOOGLE SATÉLITE GEORREFERENCIADO + ROTA PERSONALIZADA + CONE DE VISÃO
   // ===========================================================================
-  let activeScMapFilter = "pano360";
-  let lastRadarKey = "";
+  function getRotaPointsForMap(filterKey, catKey) {
+    const pts = getAllRotaPointsRaw();
+    let list = pts;
+    if (filterKey === "pano360") {
+      list = pts.filter(p => Boolean(p.sceneId));
+    } else if (filterKey && filterKey !== "all") {
+      list = pts.filter(p => p.regionKey === filterKey);
+    }
+    if (catKey && catKey !== "all") {
+      list = list.filter(p => (p.category || "atrativos") === catKey);
+    }
+    return list;
+  }
 
-  function getRotaPointsForMap(filterKey) {
-    const pts = (window.ROTA_LUMIAR_DATA && Array.isArray(window.ROTA_LUMIAR_DATA.points))
-      ? window.ROTA_LUMIAR_DATA.points.filter(p => typeof p.lat === "number" && typeof p.lng === "number")
-      : [];
-    if (filterKey === "pano360") return pts.filter(p => Boolean(p.sceneId));
-    if (filterKey && filterKey !== "all") return pts.filter(p => p.regionKey === filterKey);
+  function getAreaPointsForSelection(filterKey) {
+    const pts = getAllRotaPointsRaw();
+    if (filterKey && filterKey !== "all" && filterKey !== "pano360") {
+      return pts.filter(p => p.regionKey === filterKey);
+    }
     return pts;
+  }
+
+  getScVisibleAreaPtsFn = () => getRotaPointsForMap(activeScMapFilter === "pano360" ? "all" : activeScMapFilter, activeScCatFilter);
+
+  function ensureSatelliteCustomBars() {
+    const modalBody = document.querySelector("#scMapModal .sc-map-modal-body");
+    const splitEl = modalBody ? modalBody.querySelector(".sc-map-split") : null;
+    if (!modalBody || !splitEl) return;
+
+    let catBar = document.getElementById("scCategoryQuickBar");
+    if (!catBar && window.ROTA_LUMIAR_DATA && Array.isArray(window.ROTA_LUMIAR_DATA.categories)) {
+      catBar = document.createElement("div");
+      catBar.id = "scCategoryQuickBar";
+      catBar.className = "sc-cat-quick-bar";
+      const cats = window.ROTA_LUMIAR_DATA.categories;
+      catBar.innerHTML = [
+        `<button type="button" class="sc-cat-chip ${activeScCatFilter === "all" ? "active" : ""}" data-sc-cat="all">Todos os Tipos</button>`,
+        ...cats.map(c => `
+          <button type="button" class="sc-cat-chip ${activeScCatFilter === c.id ? "active" : ""}" data-sc-cat="${c.id}">
+            <span class="sc-cat-dot" style="background:${c.color || "#38bdf8"};"></span>
+            <span>${c.label}</span>
+          </button>
+        `)
+      ].join("");
+      modalBody.insertBefore(catBar, splitEl);
+      catBar.addEventListener("click", ev => {
+        const btn = ev.target.closest("[data-sc-cat]");
+        if (!btn) return;
+        activeScCatFilter = btn.getAttribute("data-sc-cat") || "all";
+        catBar.querySelectorAll("[data-sc-cat]").forEach(b => b.classList.toggle("active", b === btn));
+        renderFilteredSatelliteMarkers(activeScMapFilter);
+      });
+    }
+
+    let routeBar = document.getElementById("scCustomRouteBar");
+    if (!routeBar) {
+      routeBar = document.createElement("div");
+      routeBar.id = "scCustomRouteBar";
+      routeBar.className = "sc-custom-route-bar";
+      modalBody.insertBefore(routeBar, splitEl);
+    }
+    bindCustomRouteBarActions(routeBar, getScVisibleAreaPtsFn);
+    renderCustomRouteBarContents(routeBar, getScVisibleAreaPtsFn().length);
   }
 
   function buildRotaPointGooglePopupHTML(pt) {
     const linkedScene = pt.sceneId && window.TOUR_SC_DATA && window.TOUR_SC_DATA.scenes
       ? window.TOUR_SC_DATA.scenes[pt.sceneId]
       : null;
-    const lat = pt.lat;
-    const lng = pt.lng;
-    const gmapsUrl = (linkedScene && linkedScene.googleMapsUrl)
-      || `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
-    const gdirUrl = (linkedScene && linkedScene.googleDirectionsUrl)
-      || `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
+    const gmapsUrl = buildGoogleMapsSearchUrl(pt);
+    const gdirUrl = buildGoogleMapsDirUrl(pt);
+    const placeLabel = getPointGoogleQuery(pt);
     const photoUrl = linkedScene ? (linkedScene.staticPhoto || linkedScene.thumbPhoto) : "";
+    const inRoute = isPointInCustomRoute(pt.num);
 
     return `
       <div style="min-width:235px;max-width:270px;font-family:Inter,sans-serif;color:#0f172a;">
@@ -2148,11 +2503,15 @@
         ${pt.endereco ? `<div style="font-size:11px;color:#475569;margin:2px 0;">📍 ${pt.endereco}</div>` : ""}
         ${pt.atendimento ? `<div style="font-size:11px;color:#475569;margin:2px 0;">🕒 ${pt.atendimento}</div>` : ""}
         ${pt.telefone ? `<div style="font-size:11px;color:#475569;margin:2px 0;">📞 ${pt.telefone}</div>` : ""}
-        <div style="font-size:10.5px;color:#64748b;font-family:monospace;margin-top:3px;">GPS: ${lat.toFixed(6)}, ${lng.toFixed(6)}</div>
+        <div style="font-size:10.5px;color:#0369a1;margin-top:3px;"><strong>Google Maps:</strong> ${placeLabel}</div>
         <div style="display:flex;flex-direction:column;gap:5px;margin-top:8px;">
+          <button type="button" onclick="window.GeoSC360.toggleRouteStop(${pt.num})"
+            style="width:100%;padding:7px 10px;background:${inRoute ? "#dcfce7" : "#f1f5f9"};color:${inRoute ? "#14532d" : "#0f172a"};border:1.5px solid ${inRoute ? "#16a34a" : "#94a3b8"};border-radius:6px;cursor:pointer;font-size:11.5px;font-weight:800;">
+            ${inRoute ? "✓ Na Minha Rota (Clique para remover)" : "➕ Incluir na Minha Rota"}
+          </button>
           <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer"
             style="display:block;text-align:center;padding:7px 10px;background:#1d4ed8;color:#fff;border-radius:6px;text-decoration:none;font-size:11.5px;font-weight:800;">
-            🗺️ Ir para o Google Maps ↗
+            🗺️ Ver Local no Google Maps ↗
           </a>
           <a href="${gdirUrl}" target="_blank" rel="noopener noreferrer"
             style="display:block;text-align:center;padding:6px 10px;background:#0f766e;color:#fff;border-radius:6px;text-decoration:none;font-size:11px;font-weight:700;">
@@ -2174,21 +2533,33 @@
     if (!sidebar) return;
 
     sidebar.innerHTML = `
-      <div class="sc-sidebar-header">Pontos no Satélite (${pts.length}) • Clique para focar</div>
+      <div class="sc-sidebar-header">Pontos no Satélite (${pts.length}) • Marque sua rota</div>
       ${pts.map(pt => {
         const numClass = pt.sceneId ? "is-360" : `cat-${pt.category || "atrativos"}`;
         const activeClass = pt.num === selectedNum ? "active" : "";
+        const checkedAttr = isPointInCustomRoute(pt.num) ? "checked" : "";
         return `
-          <button type="button" class="sc-sidebar-item ${activeClass}" data-map-pt-num="${pt.num}">
-            <span class="sc-sidebar-num ${numClass}">${pt.num}</span>
-            <span class="sc-sidebar-info">
-              <strong class="sc-sidebar-name">${pt.name}${pt.sceneId ? " 📷 360°" : ""}</strong>
-              <span class="sc-sidebar-sub">${pt.trilha || pt.endereco || pt.region}</span>
-            </span>
-          </button>
+          <div class="sc-sidebar-item ${activeClass}">
+            <label class="sc-stop-check-wrap" title="Incluir ou remover da Minha Rota">
+              <input type="checkbox" class="sc-stop-check" data-stop-num="${pt.num}" ${checkedAttr} />
+            </label>
+            <button type="button" class="sc-sidebar-focus-btn" data-map-pt-num="${pt.num}">
+              <span class="sc-sidebar-num ${numClass}">${pt.num}</span>
+              <span class="sc-sidebar-info">
+                <strong class="sc-sidebar-name">${pt.name}${pt.sceneId ? " 📷 360°" : ""}</strong>
+                <span class="sc-sidebar-sub">${pt.trilha || pt.endereco || pt.region}</span>
+              </span>
+            </button>
+          </div>
         `;
       }).join("")}
     `;
+
+    sidebar.querySelectorAll(".sc-stop-check[data-stop-num]").forEach(cb => {
+      cb.addEventListener("change", () => {
+        togglePointInCustomRoute(Number(cb.getAttribute("data-stop-num")));
+      });
+    });
 
     sidebar.querySelectorAll("[data-map-pt-num]").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -2196,7 +2567,8 @@
         const pt = pts.find(p => p.num === num);
         if (!pt) return;
         sidebar.querySelectorAll(".sc-sidebar-item").forEach(el => el.classList.remove("active"));
-        btn.classList.add("active");
+        const wrapItem = btn.closest(".sc-sidebar-item");
+        if (wrapItem) wrapItem.classList.add("active");
 
         const marker = state.leafletMarkers && state.leafletMarkers[num];
         if (state.leafletMap && marker) {
@@ -2296,9 +2668,18 @@
 
   function renderFilteredSatelliteMarkers(filterKey) {
     activeScMapFilter = filterKey || "pano360";
-    const allPts = getRotaPointsForMap("all");
-    const focusPts = getRotaPointsForMap(activeScMapFilter);
+    const allPts = getRotaPointsForMap("all", activeScCatFilter);
+    const focusPts = getRotaPointsForMap(activeScMapFilter, activeScCatFilter);
     const mapPts = activeScMapFilter === "pano360" ? allPts : focusPts;
+
+    if (routeAutoSelected) {
+      const autoBasePts = activeScMapFilter === "pano360"
+        ? getAreaPointsForSelection("all")
+        : focusPts;
+      selectedStopNums = autoBasePts.map(p => Number(p.num));
+    }
+
+    ensureSatelliteCustomBars();
     renderMapSidebar(activeScMapFilter === "pano360" ? allPts : focusPts, null);
 
     document.querySelectorAll("#scMapQuickBar .sc-filter-btn").forEach(btn => {
@@ -2388,7 +2769,7 @@
       window.L.polyline(mapPts.map(p => [p.lat, p.lng]), {
         color: "#f59e0b",
         weight: 3,
-        opacity: 0.85
+        opacity: 0.72
       }).addTo(state.leafletMarkersLayer);
     }
 
@@ -2428,14 +2809,17 @@
         const sidebarBtn = document.querySelector(`#scMapPointsSidebar [data-map-pt-num="${pt.num}"]`);
         if (sidebarBtn) {
           document.querySelectorAll("#scMapPointsSidebar .sc-sidebar-item").forEach(el => el.classList.remove("active"));
-          sidebarBtn.classList.add("active");
-          sidebarBtn.scrollIntoView({ block: "nearest", behavior: "smooth" });
+          const itemWrap = sidebarBtn.closest(".sc-sidebar-item");
+          if (itemWrap) {
+            itemWrap.classList.add("active");
+            itemWrap.scrollIntoView({ block: "nearest", behavior: "smooth" });
+          }
         }
       });
       state.leafletMarkers[pt.num] = marker;
     });
 
-    if (activeScMapFilter === "pano360") {
+    if (activeScMapFilter === "pano360" && activeScCatFilter === "all") {
       const curScene = window.TOUR_SC_DATA && window.TOUR_SC_DATA.scenes
         ? window.TOUR_SC_DATA.scenes[state.currentSceneId]
         : null;
@@ -2465,6 +2849,8 @@
       });
     }
 
+    drawSelectedRouteOverlayOnMap();
+    if (typeof rdlSyncUiCallback === "function") rdlSyncUiCallback();
     updateLiveSatelliteRadar(true);
   }
 
@@ -2473,8 +2859,9 @@
     if (!mapContainer) return;
 
     if (typeof window.L === "undefined") {
-      renderOfflineMapFallback(mapContainer, getRotaPointsForMap(activeScMapFilter));
-      renderMapSidebar(getRotaPointsForMap("all"), null);
+      ensureSatelliteCustomBars();
+      renderOfflineMapFallback(mapContainer, getRotaPointsForMap(activeScMapFilter, activeScCatFilter));
+      renderMapSidebar(getRotaPointsForMap(activeScMapFilter === "pano360" ? "all" : activeScMapFilter, activeScCatFilter), null);
       bindScMapQuickButtons();
       return;
     }
@@ -2541,20 +2928,25 @@
   }
 
   function renderOfflineMapFallback(container, pts) {
-    const list = pts || getRotaPointsForMap(activeScMapFilter);
+    const list = pts || getRotaPointsForMap(activeScMapFilter, activeScCatFilter);
     container.innerHTML = `
       <div style="padding:18px;color:#fff;background:#10231c;height:100%;overflow:auto;">
-        <h4 style="margin-bottom:10px;">🛰️ Pontos Georreferenciados no Google — Rota Lumiar (${list.length} pontos):</h4>
+        <h4 style="margin-bottom:10px;">🛰️ Pontos Reais no Google Maps (${list.length} pontos):</h4>
         <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px;">
           ${list.map(pt => {
-            const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${pt.lat},${pt.lng}`;
-            const gdirUrl = `https://www.google.com/maps/dir/?api=1&destination=${pt.lat},${pt.lng}`;
+            const gmapsUrl = buildGoogleMapsSearchUrl(pt);
+            const gdirUrl = buildGoogleMapsDirUrl(pt);
+            const inRoute = isPointInCustomRoute(pt.num);
             return `
               <div style="background:rgba(255,255,255,0.08);padding:11px;border-radius:8px;border:1px solid rgba(255,255,255,0.15);">
                 <strong>${pt.num}. ${pt.name}</strong>
                 <div style="font-size:11.5px;color:#cbd5e1;margin:3px 0;">${pt.endereco || pt.region}</div>
-                <div style="font-size:10.5px;color:#a7f3d0;margin-bottom:8px;">GPS: ${pt.lat.toFixed(5)}, ${pt.lng.toFixed(5)}</div>
+                <div style="font-size:10.5px;color:#a7f3d0;margin-bottom:8px;">Google Maps: ${getPointGoogleQuery(pt)}</div>
                 <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button type="button" onclick="window.GeoSC360.toggleRouteStop(${pt.num})"
+                    style="padding:5px 9px;background:${inRoute ? "#16a34a" : "#334155"};color:#fff;border:none;border-radius:5px;cursor:pointer;font-size:11px;font-weight:700;">
+                    ${inRoute ? "✓ Na Rota" : "+ Rota"}
+                  </button>
                   <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer"
                     style="padding:5px 9px;background:#1d4ed8;color:#fff;border-radius:5px;text-decoration:none;font-size:11px;font-weight:700;">
                     Google Maps ↗
@@ -2743,6 +3135,9 @@
         closeAuxiliaryDrawers();
       }
       loadScene(sceneId, animate);
+    },
+    toggleRouteStop: function (num) {
+      togglePointInCustomRoute(num);
     },
     openRotaLumiar: function () {
       buildRioDaLuzIllustratedMap();

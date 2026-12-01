@@ -153,7 +153,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Seixos basálticos rolados da Fm. Serra Geral moldados pelo Rio Rocinha",
       "atendimento": "Acesso livre o ano inteiro (cuidado com enxurradas)",
-      "description": "Poço natural cristalino no Rio Rocinha emoldurado por paredão vulcânico e prainha de seixos cuja silhueta vista de cima lembra o corpo de um violão. Ponto 360° integrado ao Geoparque UNESCO."
+      "description": "Poço natural cristalino no Rio Rocinha emoldurado por paredão vulcânico e prainha de seixos cuja silhueta vista de cima lembra o corpo de um violão. Ponto 360° integrado ao Geoparque UNESCO.",
+      "googleQuery": "Poço do Violão, Timbé do Sul - SC"
     },
     {
       "num": 2,
@@ -170,7 +171,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Degrau em derrames basálticos da Formação Serra Geral",
       "atendimento": "Área rural comunitária (respeitar propriedades locais)",
-      "description": "Queda de cerca de 15 m no encontro com o Rio Figueira que escorre suavemente sobre rocha negra basáltica cercada por xaxins e samambaias. Excelente complemento a pé do Poço do Violão."
+      "description": "Queda de cerca de 15 m no encontro com o Rio Figueira que escorre suavemente sobre rocha negra basáltica cercada por xaxins e samambaias. Excelente complemento a pé do Poço do Violão.",
+      "googleQuery": "Cachoeira Véu de Noiva, Timbé do Sul - SC"
     },
     {
       "num": 3,
@@ -187,7 +189,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil a Moderada",
       "geologia": "Contato estratigráfico Arenito Botucatu × Basalto Serra Geral (salto 45 m)",
       "atendimento": "Recomendado acompanhamento de condutor em trechos escorregadios",
-      "description": "Imponente salto de 45 metros dentro do Cânion do Rio Fortuna (Provedan, 2023). Revela em paredão vertical o contato geológico entre os antigos desertos do Botucatu e os derrames de lava mesozoicos."
+      "description": "Imponente salto de 45 metros dentro do Cânion do Rio Fortuna (Provedan, 2023). Revela em paredão vertical o contato geológico entre os antigos desertos do Botucatu e os derrames de lava mesozoicos.",
+      "googleQuery": "Geossítio Cascata do Padre, Timbé do Sul - SC"
     },
     {
       "num": 4,
@@ -204,7 +207,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Pesada (guia local obrigatório)",
       "geologia": "Fenda tectônica esculpida em basaltos da Formação Serra Geral",
       "atendimento": "Somente com condutores credenciados do Geoparque",
-      "description": "Travessia clássica de aquatrekking pelo interior do Cânion do Rio Fortuna, passando por poços esmeralda e blocos rolados monumentais até o salto do Gavião Tesoura."
+      "description": "Travessia clássica de aquatrekking pelo interior do Cânion do Rio Fortuna, passando por poços esmeralda e blocos rolados monumentais até o salto do Gavião Tesoura.",
+      "googleQuery": "Cachoeira do Gavião Tesoura, Timbé do Sul - SC"
     },
     {
       "num": 5,
@@ -223,7 +227,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada",
       "geologia": "Erosão diferencial em derrames vesiculares da Fm. Serra Geral formando gruta sob a queda",
       "atendimento": "Propriedade rural com recepção e taxa simbólica de manutenção",
-      "description": "Um dos maiores cartões-postais do Geoparque UNESCO em Timbé do Sul (Provedan, 2023): queda livre de ~52 m formando cortina d'água diante de abrigo rochoso. Foto 360° de drone disponível."
+      "description": "Um dos maiores cartões-postais do Geoparque UNESCO em Timbé do Sul (Provedan, 2023): queda livre de ~52 m formando cortina d'água diante de abrigo rochoso. Foto 360° de drone disponível.",
+      "googleQuery": "Geossítio Cachoeira da Cortina, Timbé do Sul - SC"
     },
     {
       "num": 6,
@@ -240,7 +245,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Leito escavado em camadas areníticas da Formação Botucatu",
       "atendimento": "Área privada com camping, estacionamento e almoço sob reserva",
-      "description": "Cachoeiras escalonadas e poço profundo encaixado em rocha arenítica avermelhada com águas límpidas. Estrutura receptiva familiar com área de acampamento e gastronomia colonial."
+      "description": "Cachoeiras escalonadas e poço profundo encaixado em rocha arenítica avermelhada com águas límpidas. Estrutura receptiva familiar com área de acampamento e gastronomia colonial.",
+      "googleQuery": "Poço do Caixão, Timbé do Sul - SC"
     },
     {
       "num": 7,
@@ -257,7 +263,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada (com guia da propriedade)",
       "geologia": "48,5 m de paleotocas da megafauna Pleistocênica em Arenito Botucatu + 7 gravuras rupestres",
       "atendimento": "Agendamento prévio obrigatório com os anfitriões locais",
-      "description": "Indicação direta de campo & Google Maps: geossítio emblemático com tocas escavadas por tatus-gigantes pré-históricos, marcas de garras preservadas, inscrições rupestres e cachoeiras em trilha fechada."
+      "description": "Indicação direta de campo & Google Maps: geossítio emblemático com tocas escavadas por tatus-gigantes pré-históricos, marcas de garras preservadas, inscrições rupestres e cachoeiras em trilha fechada.",
+      "googleQuery": "Geossítio Portal do Palmiro — Paleotoca Toca do Tatu, Timbé do Sul - SC"
     },
     {
       "num": 8,
@@ -274,7 +281,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada",
       "geologia": "Morro testemunho com sequência Fm. Rio do Rasto recoberta por Arenito Botucatu",
       "atendimento": "Acesso diurno livre (melhor visibilidade nas primeiras horas da manhã)",
-      "description": "Mirante geomorfológico estudado por Valdati et al. (2021) e Provedan (2023): morro testemunho isolado na borda da bacia que proporciona vista de 360° sobre os vales arrozeiros e a escarpa da Serra Geral."
+      "description": "Mirante geomorfológico estudado por Valdati et al. (2021) e Provedan (2023): morro testemunho isolado na borda da bacia que proporciona vista de 360° sobre os vales arrozeiros e a escarpa da Serra Geral.",
+      "googleQuery": "Morro da Gurita, Timbé do Sul - SC"
     },
     {
       "num": 9,
@@ -291,7 +299,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada (guia local recomendado)",
       "geologia": "Falésias continentais de Arenito Botucatu e espeleotemas silicosos raros",
       "atendimento": "Com agendamento via condutores do Geoparque",
-      "description": "Cinturão de paredões esbranquiçados ruiniformes da Formação Botucatu com 2,8 km de extensão, grutas e espeleotemas de sílica raros descritos nos artigos do Georroteiro da Serra Geral."
+      "description": "Cinturão de paredões esbranquiçados ruiniformes da Formação Botucatu com 2,8 km de extensão, grutas e espeleotemas de sílica raros descritos nos artigos do Georroteiro da Serra Geral.",
+      "googleQuery": "Geossítio Paredão da Areia Branca, Timbé do Sul - SC"
     },
     {
       "num": 10,
@@ -308,7 +317,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada",
       "geologia": "Fissura estrutural de 12 m de altura × 200 m de comprimento no Arenito Botucatu",
       "atendimento": "Visitação recomendada com condutor local",
-      "description": "Estreito corredor geológico de 200 metros entre paredes verticais de arenito eólico, conhecido historicamente como antiga armadilha natural de caça e ponto singular de espeleogênese em arenito."
+      "description": "Estreito corredor geológico de 200 metros entre paredes verticais de arenito eólico, conhecido historicamente como antiga armadilha natural de caça e ponto singular de espeleogênese em arenito.",
+      "googleQuery": "Fenda da Raia, Timbé do Sul - SC"
     },
     {
       "num": 11,
@@ -325,7 +335,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada",
       "geologia": "Quedas duplas de ~40 m esculpidas na Formação Rio do Rasto",
       "atendimento": "Região próxima ao centro Nono Polli e turismo rural local",
-      "description": "Par de quedas d'água de aproximadamente 40 metros sobre siltitos e arenitos permotriássicos da Formação Rio do Rasto, compondo a etapa final leste do Georroteiro de Timbé do Sul."
+      "description": "Par de quedas d'água de aproximadamente 40 metros sobre siltitos e arenitos permotriássicos da Formação Rio do Rasto, compondo a etapa final leste do Georroteiro de Timbé do Sul.",
+      "googleQuery": "Cachoeiras do Rio do Salto, Timbé do Sul - SC"
     },
     {
       "num": 12,
@@ -342,7 +353,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil (acessível)",
       "geologia": "Acervo com amostras de fósseis, minerais e rochas da Bacia do Paraná",
       "atendimento": "Segunda a sexta 08h–17h; fins de semana sob consulta no CAT",
-      "description": "Centro de Atendimento ao Turista e museu que reúne acervo arqueológico Xokleng, geodiversidade do Geoparque e memória dos colonizadores italianos e açorianos."
+      "description": "Centro de Atendimento ao Turista e museu que reúne acervo arqueológico Xokleng, geodiversidade do Geoparque e memória dos colonizadores italianos e açorianos.",
+      "googleQuery": "Museu da Terra e da Cultura, Morro Grande - SC"
     },
     {
       "num": 13,
@@ -359,7 +371,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil (acesso veicular até o topo)",
       "geologia": "Elevação de 328 m sobre sedimentos da Fm. Rio do Rasto e várzeas quaternárias",
       "atendimento": "Acesso livre; balanço panorâmico e área de decolagem de voo livre",
-      "description": "Mirante clássico de 328 m com panorama dos tabuleiros de arroz irrigado ao sul e das escarpas da Serra Geral e do Cânion Realengo ao norte."
+      "description": "Mirante clássico de 328 m com panorama dos tabuleiros de arroz irrigado ao sul e das escarpas da Serra Geral e do Cânion Realengo ao norte.",
+      "googleQuery": "Morro da Rampa, Morro Grande - SC"
     },
     {
       "num": 14,
@@ -376,7 +389,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil a Moderada",
       "geologia": "Corredeiras e saltos em arenitos finos e folhelhos da Fm. Rio do Rasto",
       "atendimento": "Estrutura de pousada e turismo rural na comunidade",
-      "description": "Sequência de poços cristalinos e pequenas cachoeiras na transição com a Reserva Biológica Estadual do Aguaí, integrando gastronomia colonial e hospitalidade rural."
+      "description": "Sequência de poços cristalinos e pequenas cachoeiras na transição com a Reserva Biológica Estadual do Aguaí, integrando gastronomia colonial e hospitalidade rural.",
+      "googleQuery": "Cachoeiras do Rio Saltinho, Morro Grande - SC"
     },
     {
       "num": 15,
@@ -393,7 +407,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Terraços aluviais férteis ao pé da escarpa para cultivo de cana-de-açúcar",
       "atendimento": "Visitação e degustação em alambique artesanal de cobre",
-      "description": "Parada cultural recomendada por Provedan (2023) no Georroteiro de Morro Grande: produção tradicional de cachaça e licores em alambique de cobre com atendimento familiar."
+      "description": "Parada cultural recomendada por Provedan (2023) no Georroteiro de Morro Grande: produção tradicional de cachaça e licores em alambique de cobre com atendimento familiar.",
+      "googleQuery": "Alambique Macarini, Morro Grande - SC"
     },
     {
       "num": 16,
@@ -410,7 +425,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada a Pesada (rapel com operadora)",
       "geologia": "Salto de 80 m em escarpa arenítica da Formação Rio do Rasto / Botucatu",
       "atendimento": "Acesso mediante agendamento/acompanhamento de guias locais",
-      "description": "Imponente salto vertical de 80 metros rodeado por mata fechada, muito procurado para trekking de cachoeiras e rapel guiado no Georroteiro de Morro Grande."
+      "description": "Imponente salto vertical de 80 metros rodeado por mata fechada, muito procurado para trekking de cachoeiras e rapel guiado no Georroteiro de Morro Grande.",
+      "googleQuery": "Cachoeira da Pedra Branca, Morro Grande - SC"
     },
     {
       "num": 17,
@@ -427,7 +443,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Queda de 12 m formando refração luminosa contínua sobre lajeado",
       "atendimento": "Pousada, restaurante colonial e loja de destilados anexos",
-      "description": "Complexo turístico em Três Barras citado nos artigos do Georroteiro (Valdati et al., 2024): reúne trilha leve até a Cachoeira do Arco-Íris, almoço típico e cachaçaria artesanal."
+      "description": "Complexo turístico em Três Barras citado nos artigos do Georroteiro (Valdati et al., 2024): reúne trilha leve até a Cachoeira do Arco-Íris, almoço típico e cachaçaria artesanal.",
+      "googleQuery": "Cachoeira do Arco-Íris & Alambique Longaretti, Morro Grande - SC"
     },
     {
       "num": 18,
@@ -444,7 +461,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Degraus estruturais e marmitas de abrasão fluvial na Formação Rio do Rasto",
       "atendimento": "Acesso livre; parada didática obrigatória do Geoparque",
-      "description": "Geossítio de altíssima acessibilidade (Provedan et al., 2026) que expõe perfeitamente camadas sedimentares, degraus erosivos e marmitas (caldeirões) escavadas pelos seixos no leito."
+      "description": "Geossítio de altíssima acessibilidade (Provedan et al., 2026) que expõe perfeitamente camadas sedimentares, degraus erosivos e marmitas (caldeirões) escavadas pelos seixos no leito.",
+      "googleQuery": "Geossítio Cachoeira Toca do Tatu, Morro Grande - SC"
     },
     {
       "num": 19,
@@ -461,7 +479,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada (condutor recomendado)",
       "geologia": "Contato geológico Serra Geral × Rio do Rasto em queda monumental (~100 m)",
       "atendimento": "Sinalizado com painel interpretativo do Geoparque Caminhos dos Cânions",
-      "description": "Destaque enviado no Google Maps e detalhado na Tabela 5 de Provedan (2023): impressionante queda de quase 100 metros encaixada na escarpa de Três Barras, marco do Geoparque Mundial UNESCO."
+      "description": "Destaque enviado no Google Maps e detalhado na Tabela 5 de Provedan (2023): impressionante queda de quase 100 metros encaixada na escarpa de Três Barras, marco do Geoparque Mundial UNESCO.",
+      "googleQuery": "Geossítio Cachoeira do Bizungo, Morro Grande - SC"
     },
     {
       "num": 20,
@@ -478,7 +497,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada a Pesada (guia local recomendado)",
       "geologia": "~100 m de túneis fósseis (icnofósseis de preguiça-gigante) no Arenito Botucatu",
       "atendimento": "Visitação agendada com guias de Três Barras / Morro Grande",
-      "description": "Maior conjunto de paleotocas do município, com nítidas marcas de garras da megafauna extinta e vestígios indígenas Xokleng, além de acesso próximo à Queda do Risco (40 m)."
+      "description": "Maior conjunto de paleotocas do município, com nítidas marcas de garras da megafauna extinta e vestígios indígenas Xokleng, além de acesso próximo à Queda do Risco (40 m).",
+      "googleQuery": "Geossítio Paleotoca das Três Barras & Queda do Risco, Morro Grande - SC"
     },
     {
       "num": 21,
@@ -495,7 +515,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície aluvio-coluvionar aos pés das muralhas da Serra Geral (cânions Itaimbezinho e Malacara)",
       "atendimento": "Decolagens de balão ao amanhecer mediante agendamento prévio",
-      "description": "Principal polo receptivo do Geoparque Mundial UNESCO Caminhos dos Cânions do Sul (canionsdosul.org / canyonsdosul.com.br), famoso pelos voos de balão de ar quente diante dos cânions."
+      "description": "Principal polo receptivo do Geoparque Mundial UNESCO Caminhos dos Cânions do Sul (canionsdosul.org / canyonsdosul.com.br), famoso pelos voos de balão de ar quente diante dos cânions.",
+      "googleQuery": "Praia Grande — Centro & Decolagem de Balões, Praia Grande - SC"
     },
     {
       "num": 22,
@@ -512,7 +533,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil (atenção ao estacionar na serra)",
       "geologia": "Seção estratigráfica completa: Botucatu na base até os derrames ácidos de topo da Serra Geral",
       "atendimento": "Acesso livre; passagem clássica para a parte alta dos parques nacionais",
-      "description": "Espetacular janela cênica da Serra do Faxinal com vista frontal das torres basálticas, do vale do Rio do Boi e da planície costeira até o Oceano Atlântico em dias claros."
+      "description": "Espetacular janela cênica da Serra do Faxinal com vista frontal das torres basálticas, do vale do Rio do Boi e da planície costeira até o Oceano Atlântico em dias claros.",
+      "googleQuery": "Mirante do Morro dos Cabritos, Praia Grande - SC"
     },
     {
       "num": 23,
@@ -529,7 +551,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada",
       "geologia": "Garganta de erosão fluvial entre paredões vulcânicos de 600 m de altura",
       "atendimento": "Entrada pelo PARNA da Serra Geral (recomendado condutor local)",
-      "description": "Recomendação enviada no Google Maps: caminhada pelo interior da fenda monumental do Cânion Malacara até piscinas cristalinas encaixadas entre grandiosos anfiteatros de pedra."
+      "description": "Recomendação enviada no Google Maps: caminhada pelo interior da fenda monumental do Cânion Malacara até piscinas cristalinas encaixadas entre grandiosos anfiteatros de pedra.",
+      "googleQuery": "Trilha do Cânion Malacara, Praia Grande - SC"
     },
     {
       "num": 24,
@@ -546,7 +569,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Pesada (guia credenciado obrigatório)",
       "geologia": "Geossítio âncora: paredes basálticas e riolíticas de até 720 m de desnível vertical",
       "atendimento": "Abertura controlada pelo ICMBio; cancelada em dias de chuva",
-      "description": "Um dos trekkings mais icônicos do Brasil (destaque Google Maps & canionsdosul.org): percorre o fundo do Cânion Itaimbezinho olhando de baixo as cachoeiras das Andorinhas e Véu da Noiva."
+      "description": "Um dos trekkings mais icônicos do Brasil (destaque Google Maps & canionsdosul.org): percorre o fundo do Cânion Itaimbezinho olhando de baixo as cachoeiras das Andorinhas e Véu da Noiva.",
+      "googleQuery": "Trilha do Rio do Boi, Praia Grande - SC"
     },
     {
       "num": 25,
@@ -563,7 +587,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície aluvial fértil drenada pelos rios da Pedra e Turvo ao pé dos cânions",
       "atendimento": "Comércio, hospedagens rurais e operadoras de ecoturismo",
-      "description": "Porta de entrada para os vales e cânions de Jacinto Machado, unindo cultura rural das lavouras de banana e arroz com o acesso aos cânions Fortaleza, Churriado e Cambajuva."
+      "description": "Porta de entrada para os vales e cânions de Jacinto Machado, unindo cultura rural das lavouras de banana e arroz com o acesso aos cânions Fortaleza, Churriado e Cambajuva.",
+      "googleQuery": "Portal & Centro de Jacinto Machado, Jacinto Machado - SC"
     },
     {
       "num": 26,
@@ -580,7 +605,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil a Moderada",
       "geologia": "Complexo de paleotocas em arenito e transição imediata para a escarpa vulcânica",
       "atendimento": "Pousadas ecológicas, guias e alimentação caseira no vale",
-      "description": "Vale preservado ao pé dos paredões da Serra Geral que abriga paleotocas da megafauna, cachoeiras de águas frias e pousadas charmosas ponto de partida para grandes travessias."
+      "description": "Vale preservado ao pé dos paredões da Serra Geral que abriga paleotocas da megafauna, cachoeiras de águas frias e pousadas charmosas ponto de partida para grandes travessias.",
+      "googleQuery": "Comunidade & Paleotocas de Engenho Velho, Jacinto Machado - SC"
     },
     {
       "num": 27,
@@ -597,7 +623,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Moderada a Pesada",
       "geologia": "Crista basáltica destacada frente aos cânions Fortaleza e Churriado (~1.000 m)",
       "atendimento": "Recomendado nascer do sol ou amanhecer acima das nuvens com condutor",
-      "description": "Destaque enviado no Google Maps: um dos mirantes mais espetaculares do sul catarinense, permitindo contemplar lado a lado o mar de nuvens sobre a planície costeira e as muralhas dos cânions."
+      "description": "Destaque enviado no Google Maps: um dos mirantes mais espetaculares do sul catarinense, permitindo contemplar lado a lado o mar de nuvens sobre a planície costeira e as muralhas dos cânions.",
+      "googleQuery": "Morro do Carasal, Jacinto Machado - SC"
     },
     {
       "num": 28,
@@ -614,7 +641,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Pesada (guia local obrigatório)",
       "geologia": "Garganta profunda com paredões de mais de 800 m e cascata da Cachoeira do Tigre Preto vista de baixo",
       "atendimento": "Condutores locais credenciados (verificar clima/vazão antes)",
-      "description": "Aventureira trilha pelas águas cristalinas do interior do Cânion Fortaleza (canionsdosul.org), passando pelo Poço do Beija-Flor e pela Cachoeira dos Piazza em meio aos gigantes de basalto."
+      "description": "Aventureira trilha pelas águas cristalinas do interior do Cânion Fortaleza (canionsdosul.org), passando pelo Poço do Beija-Flor e pela Cachoeira dos Piazza em meio aos gigantes de basalto.",
+      "googleQuery": "Trilha do Tigre Preto, Jacinto Machado - SC"
     },
     {
       "num": 29,
@@ -631,7 +659,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Falésias fósseis areníticas retrabalhadas pelas variações do nível do mar no Quaternário",
       "atendimento": "Acesso livre; estrutura turística completa na praia",
-      "description": "Única falésia arenítica monumental desse porte no litoral sul de SC (geoparquecostoeselagunas / canionsdosul): paredões alaranjados com cavernas de erosão marinha e dunas móveis gigantes."
+      "description": "Única falésia arenítica monumental desse porte no litoral sul de SC (geoparquecostoeselagunas / canionsdosul): paredões alaranjados com cavernas de erosão marinha e dunas móveis gigantes.",
+      "googleQuery": "Falésias & Furnas do Morro dos Conventos, Araranguá - SC"
     },
     {
       "num": 30,
@@ -648,7 +677,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Topo do platô costeiro sobre os sedimentos eólicos e fluviomarinhos do Araranguá",
       "atendimento": "Mirante aberto diariamente; decolagem de parapente quando há vento leste/nordeste",
-      "description": "Mirante panorâmico junto ao Farol da Marinha que domina a foz do Rio Araranguá, as dunas douradas e quilômetros de oceano aberto."
+      "description": "Mirante panorâmico junto ao Farol da Marinha que domina a foz do Rio Araranguá, as dunas douradas e quilômetros de oceano aberto.",
+      "googleQuery": "Farol & Rampa de Voo Livre, Araranguá - SC"
     },
     {
       "num": 31,
@@ -665,7 +695,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Cordões arenosos holocênicos e dinâmica de migração da foz do Rio Araranguá",
       "atendimento": "Vila pesqueira tradicional com gastronomia de frutos do mar",
-      "description": "Ponto enviado no Google Maps: recanto tranquilo em Balneário Ilhas onde o antigo canal do Rio Araranguá encontra bancos de areia, lagoas costeiras e pesca artesanal."
+      "description": "Ponto enviado no Google Maps: recanto tranquilo em Balneário Ilhas onde o antigo canal do Rio Araranguá encontra bancos de areia, lagoas costeiras e pesca artesanal.",
+      "googleQuery": "Antiga Barra do Rio Araranguá, Araranguá - SC"
     },
     {
       "num": 32,
@@ -682,7 +713,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície costeira arenosa retilínea e dinâmica de correntes litorâneas",
       "atendimento": "Acesso controlado para passeio e pesca amadora/esportiva",
-      "description": "Ícone turístico do município no roteiro costeiro dos cânions ao mar: píer de concreto que avança centenas de metros sobre as ondas, perfeito para observação marinha e pesca."
+      "description": "Ícone turístico do município no roteiro costeiro dos cânions ao mar: píer de concreto que avança centenas de metros sobre as ondas, perfeito para observação marinha e pesca.",
+      "googleQuery": "Praia da Meta & Plataforma de Pesca Entremares, Balneário Arroio do Silva - SC"
     },
     {
       "num": 33,
@@ -699,7 +731,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Terraços marinhos e registros pré-históricos dos povos sambaquieiros (3.000–5.000 anos A.P.)",
       "atendimento": "Infraestrutura urbana permanente na orla",
-      "description": "Núcleo balneário com registros arqueológicos de antigos grupos pescadores-coletores que ocupavam os cordões litorâneos entre lagoas e dunas antes da regressão marinha."
+      "description": "Núcleo balneário com registros arqueológicos de antigos grupos pescadores-coletores que ocupavam os cordões litorâneos entre lagoas e dunas antes da regressão marinha.",
+      "googleQuery": "Orla Central & Sítios de Sambaquis Costeiros, Balneário Arroio do Silva - SC"
     },
     {
       "num": 34,
@@ -716,7 +749,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Campo de dunas parabólicas e transversais ativas modeladas pelo vento nordeste",
       "atendimento": "Acesso livre; ideal para contemplação ao entardecer",
-      "description": "Trecho costeiro de vegetação nativa de restinga e extensos cordões de dunas preservadas, conectando o município em direção a Balneário Gaivota."
+      "description": "Trecho costeiro de vegetação nativa de restinga e extensos cordões de dunas preservadas, conectando o município em direção a Balneário Gaivota.",
+      "googleQuery": "Praia da Caçamba & Cordões de Dunas Costeiras, Balneário Arroio do Silva - SC"
     },
     {
       "num": 35,
@@ -733,7 +767,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Sistema lagunar quaternário barrado por cordões litorâneos arenosos",
       "atendimento": "Áreas abertas de contemplação, caiaque e pesca recreativa",
-      "description": "Uma das 23 km de paisagem lacustre de Balneário Gaivota: espelho d'água doce separado do oceano por dunas douradas e vegetação de butiazais."
+      "description": "Uma das 23 km de paisagem lacustre de Balneário Gaivota: espelho d'água doce separado do oceano por dunas douradas e vegetação de butiazais.",
+      "googleQuery": "Lagoa Cortada, Balneário Gaivota - SC"
     },
     {
       "num": 36,
@@ -750,7 +785,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil (acessível)",
       "geologia": "Proteção geobiológica das dunas frontais fixadas por vegetação halófila",
       "atendimento": "Espaço público arborizado, ciclovia e comércio na orla",
-      "description": "Infraestrutura modelo de conservação costeira sobre as dunas de restinga, garantindo acesso sustentável à praia e conexão visual com o mar aberto."
+      "description": "Infraestrutura modelo de conservação costeira sobre as dunas de restinga, garantindo acesso sustentável à praia e conexão visual com o mar aberto.",
+      "googleQuery": "Passarelas Ecológicas & Orla Central de Gaivota, Balneário Gaivota - SC"
     },
     {
       "num": 37,
@@ -767,7 +803,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Transição sedimentar para as lagoas de Fora e de Sombrio",
       "atendimento": "Praia ampla com poucos edifícios, ideal para lazer ao ar livre",
-      "description": "Setor mais meridional e sossegado do município, onde dunas altas e campos de restinga fazem a transição natural em direção a Passo de Torres."
+      "description": "Setor mais meridional e sossegado do município, onde dunas altas e campos de restinga fazem a transição natural em direção a Passo de Torres.",
+      "googleQuery": "Praia Valverde & Dunas do Sul, Balneário Gaivota - SC"
     },
     {
       "num": 38,
@@ -784,7 +821,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Terraços pleistocênicos entre a Lagoa do Sombrio e os tabuleiros da Planície Costeira",
       "atendimento": "Polo regional de comércio, gastronomia e serviços na BR-101",
-      "description": "Cidade polo no eixo da BR-101 que articula a planície das grandes lagoas ao litoral sul e aos acessos interiores rumo aos cânions."
+      "description": "Cidade polo no eixo da BR-101 que articula a planície das grandes lagoas ao litoral sul e aos acessos interiores rumo aos cânions.",
+      "googleQuery": "Centro Histórico & Calçadão de Sombrio, Sombrio - SC"
     },
     {
       "num": 39,
@@ -801,7 +839,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Cavidades marinhas pretéritas escavadas em arenito Botucatu pela transgressão pleistocênica (~120 mil anos)",
       "atendimento": "Santuário religioso e parque municipal abertos diariamente",
-      "description": "Um dos geossítios mais singulares do sul do Brasil (canionsdosul.org): grutas areníticas esculpidas por ondas oceânicas antigas quando o mar batia a quilômetros terra adentro, hoje integradas a um santuário."
+      "description": "Um dos geossítios mais singulares do sul do Brasil (canionsdosul.org): grutas areníticas esculpidas por ondas oceânicas antigas quando o mar batia a quilômetros terra adentro, hoje integradas a um santuário.",
+      "googleQuery": "Geossítio Furnas de Sombrio, Sombrio - SC"
     },
     {
       "num": 40,
@@ -818,7 +857,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Corpo lagunar raso (cerca de 50 km²) aprisionado pela barreira arenosa quaternária",
       "atendimento": "Ideal para vela, stand-up paddle, pesca e fotografia da Serra Geral refletida n'água",
-      "description": "Com quase 17 km de extensão, é a maior lagoa de água doce de Santa Catarina, oferecendo visual épico da silhueta da Serra Geral ao fundo em fins de tarde."
+      "description": "Com quase 17 km de extensão, é a maior lagoa de água doce de Santa Catarina, oferecendo visual épico da silhueta da Serra Geral ao fundo em fins de tarde.",
+      "googleQuery": "Lagoa de Sombrio, Sombrio - SC"
     },
     {
       "num": 41,
@@ -835,7 +875,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Cordão litorâneo arenoso separando o Atlântico da Lagoa da Tapera / de Fora",
       "atendimento": "Acesso livre; praias de águas abertas e dunas naturais",
-      "description": "Trecho tranquilo de Passo de Torres antes dos molhes do Mampituba, combinando banho de mar, pescaria de arremesso e lagoas costeiras."
+      "description": "Trecho tranquilo de Passo de Torres antes dos molhes do Mampituba, combinando banho de mar, pescaria de arremesso e lagoas costeiras.",
+      "googleQuery": "Lagoa de Fora & Praia Rosa do Mar, Passo de Torres - SC"
     },
     {
       "num": 42,
@@ -852,7 +893,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Estuário natural do Rio Mampituba — limite sul do Geoparque Caminhos dos Cânions do Sul",
       "atendimento": "Barcos de pesca, restaurantes de frutos do mar e passeios fluviais",
-      "description": "Encontro histórico das águas que descem dos cânions de Praia Grande com o Atlântico. Na divisa com Torres (RS), os molhes permitem avistar golfinhos e o perfil da Ilha dos Lobos."
+      "description": "Encontro histórico das águas que descem dos cânions de Praia Grande com o Atlântico. Na divisa com Torres (RS), os molhes permitem avistar golfinhos e o perfil da Ilha dos Lobos.",
+      "googleQuery": "Foz do Rio Mampituba & Ponte Pênsil, Passo de Torres - SC"
     },
     {
       "num": 43,
@@ -869,7 +911,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil (ideal para famílias e escolas)",
       "geologia": "Remanescente florestal sobre terraços sedimentares e lagoa preservada",
       "atendimento": "Centro de visitantes, mirante da copa das árvores e macacos-prego em vida livre",
-      "description": "Indicação enviada no Google Maps: um dos principais parques ecológicos do sul de SC, famoso pela fauna silvestre dócil, trilhas interpretativas acessíveis e educação ambiental."
+      "description": "Indicação enviada no Google Maps: um dos principais parques ecológicos do sul de SC, famoso pela fauna silvestre dócil, trilhas interpretativas acessíveis e educação ambiental.",
+      "googleQuery": "Parque Ecológico Mun. Pref. Thomaz Pedro da Rocha, Maracajá - SC"
     },
     {
       "num": 44,
@@ -886,7 +929,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Colinas suaves em sedimentos gondwânicos na transição entre a planície e o vale",
       "atendimento": "Gastronomia típica e festas tradicionais do município",
-      "description": "Complementa o parque ecológico com roteiro de turismo rural, cultura local e pontos panorâmicos voltados à planície sul-catarinense."
+      "description": "Complementa o parque ecológico com roteiro de turismo rural, cultura local e pontos panorâmicos voltados à planície sul-catarinense.",
+      "googleQuery": "Centro de Maracajá & Encostas do Morro Mãe Luzia, Maracajá - SC"
     },
     {
       "num": 45,
@@ -903,7 +947,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície aluvial meândrica do Rio Manoel Alves, tributário da bacia do Araranguá",
       "atendimento": "Orquidários, casas coloniais italianas e feira da agricultura familiar",
-      "description": "Terra marcada pela tradição italiana e arrozeira às margens do Rio Manoel Alves, com roteiro de orquidários, adegas artesanais e festas gastronômicas."
+      "description": "Terra marcada pela tradição italiana e arrozeira às margens do Rio Manoel Alves, com roteiro de orquidários, adegas artesanais e festas gastronômicas.",
+      "googleQuery": "Centro Cultural, Orquidário & Vinícolas de Meleiro, Meleiro - SC"
     },
     {
       "num": 46,
@@ -920,7 +965,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil (ciclismo e passeio de carro)",
       "geologia": "Várzeas extensas com horizonte aberto para a cadeia da Serra Geral a oeste",
       "atendimento": "Degustações mediante consulta às propriedades locais",
-      "description": "Roteiro interiorano autêntico conectando paisagens de engenhos de farinha, vinhedos familiares e horizontes rurais tranquilos entre Meleiro e Araranguá."
+      "description": "Roteiro interiorano autêntico conectando paisagens de engenhos de farinha, vinhedos familiares e horizontes rurais tranquilos entre Meleiro e Araranguá.",
+      "googleQuery": "Rota Rural de Sapiranga, Meleiro - SC"
     },
     {
       "num": 47,
@@ -937,7 +983,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Tabuleiros de arroz inundado sobre depósitos fluviais frente aos morros residuais",
       "atendimento": "Santuário comunitário e festas tradicionais italianas",
-      "description": "Região rural de grande beleza cênica onde os espelhos d'água das lavouras de arroz na Capital Catarinense da Mecanização Agrícola refletem a escarpa dos cânions."
+      "description": "Região rural de grande beleza cênica onde os espelhos d'água das lavouras de arroz na Capital Catarinense da Mecanização Agrícola refletem a escarpa dos cânions.",
+      "googleQuery": "Morro Chato & Paisagem Rural dos Arrozais, Turvo - SC"
     },
     {
       "num": 48,
@@ -954,7 +1001,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Vale fluvial formado pela drenagem que desce diretamente da Serra da Rocinha",
       "atendimento": "Estrada pavimentada de acesso rápido em direção a Timbé do Sul",
-      "description": "Passagem estratégica para quem segue de Turvo ao interior do Geoparque em Timbé do Sul, acompanhando as águas limpas que brotam dos cânions serranos."
+      "description": "Passagem estratégica para quem segue de Turvo ao interior do Geoparque em Timbé do Sul, acompanhando as águas limpas que brotam dos cânions serranos.",
+      "googleQuery": "Ponte Alta, Turvo - SC"
     },
     {
       "num": 49,
@@ -971,7 +1019,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Terraço fluvial entre o Rio Amola Faca e o Rio do Salto",
       "atendimento": "Gastronomia colonial, cafés, cervejarias artesanais e parque de exposições",
-      "description": "Centro acolhedor da Festa do Colono e de tradições italianas, servindo como base gastronômica entre Meleiro, Timbé do Sul e Ermo."
+      "description": "Centro acolhedor da Festa do Colono e de tradições italianas, servindo como base gastronômica entre Meleiro, Timbé do Sul e Ermo.",
+      "googleQuery": "Centro de Turvo & Portal dos Imigrantes, Turvo - SC"
     },
     {
       "num": 50,
@@ -988,7 +1037,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície aluvial do Rio Itoupava com enquadramento límpido da escarpa da Serra Geral",
       "atendimento": "Turismo rural comunitário e recantos à beira-rio",
-      "description": "Cenário bucólico entre Ermo e Turvo conhecido pelas estradas rurais sombreadas, campos de pastagem e vistas abertas para os paredões alaranjados da serra ao pôr do sol."
+      "description": "Cenário bucólico entre Ermo e Turvo conhecido pelas estradas rurais sombreadas, campos de pastagem e vistas abertas para os paredões alaranjados da serra ao pôr do sol.",
+      "googleQuery": "Margens do Rio Itoupava & Mirante da Serra, Ermo - SC"
     },
     {
       "num": 51,
@@ -1005,7 +1055,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície sedimentar plana conectando a BR-101 aos contrafortes de Jacinto Machado",
       "atendimento": "Produtos coloniais, floricultura e festas comunitárias",
-      "description": "Reconhecida pelo paisagismo cuidado e pela hospitalidade serena, Ermo conecta o eixo central do vale às rotas de Jacinto Machado e Praia Grande."
+      "description": "Reconhecida pelo paisagismo cuidado e pela hospitalidade serena, Ermo conecta o eixo central do vale às rotas de Jacinto Machado e Praia Grande.",
+      "googleQuery": "Igreja Matriz & Centro 'Jardim dos Cânions', Ermo - SC"
     },
     {
       "num": 52,
@@ -1022,7 +1073,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil a Moderada",
       "geologia": "Degrau em arenito/siltito com afloramentos rochosos cercados por Mata Atlântica",
       "atendimento": "Parque com área de piquenique e contato direto com a natureza",
-      "description": "Principal atrativo natural do município: queda d'água cercada por mata nativa, área de lazer ecológica e tranquilidade rural fora da rota lotada."
+      "description": "Principal atrativo natural do município: queda d'água cercada por mata nativa, área de lazer ecológica e tranquilidade rural fora da rota lotada.",
+      "googleQuery": "Parque Municipal Cachoeira da Peroba, Santa Rosa do Sul - SC"
     },
     {
       "num": 53,
@@ -1039,7 +1091,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Colinas de transição entre as lagoas costeiras e o sopé dos cânions do sul",
       "atendimento": "Igreja Matriz, gastronomia típica gaúcha/catarinense e comércio regional",
-      "description": "Ponto tradicional na ligação entre Sombrio, Jacinto Machado e São João do Sul, com rica herança cultural de colonização mista e culinária campeira."
+      "description": "Ponto tradicional na ligação entre Sombrio, Jacinto Machado e São João do Sul, com rica herança cultural de colonização mista e culinária campeira.",
+      "googleQuery": "Centro Histórico & Santuário de Santa Rosa do Sul, Santa Rosa do Sul - SC"
     },
     {
       "num": 54,
@@ -1056,7 +1109,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície coluvial fértil cortada pela rodovia cênica rumo à Serra do Faxinal",
       "atendimento": "Bancas de produtos coloniais, frutas frescas e atendimento ao viajante",
-      "description": "Principal porta rodoviária para quem deixa a BR-101 em direção a Praia Grande e ao Geoparque Caminhos dos Cânions do Sul pela SC-290."
+      "description": "Principal porta rodoviária para quem deixa a BR-101 em direção a Praia Grande e ao Geoparque Caminhos dos Cânions do Sul pela SC-290.",
+      "googleQuery": "Vila Conceição, São João do Sul - SC"
     },
     {
       "num": 55,
@@ -1073,7 +1127,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Terraços férteis do Baixo Rio Mampituba e Sertão",
       "atendimento": "Comércio rural e casas de produtos artesanais e derivados de cana",
-      "description": "Terra reconhecida pela fruticultura diversificada, orquidários e culinária típica de transição entre o planalto dos cânions e a foz do Mampituba."
+      "description": "Terra reconhecida pela fruticultura diversificada, orquidários e culinária típica de transição entre o planalto dos cânions e a foz do Mampituba.",
+      "googleQuery": "Centro, Rota das Frutas & Orquidário Regional, São João do Sul - SC"
     },
     {
       "num": 56,
@@ -1090,7 +1145,8 @@ window.ROTA_LUMIAR_DATA = {
       "dificuldade": "Fácil",
       "geologia": "Planície meândrica do Baixo Mampituba junto à foz do Rio Taíta",
       "atendimento": "Acesso livre diurno; passeios de barco e pesca esportiva",
-      "description": "Recanto fluvial de águas calmas perto da divisa com o Rio Grande do Sul, conectando os roteiros rurais de São João do Sul à bacia do Rio Mampituba."
+      "description": "Recanto fluvial de águas calmas perto da divisa com o Rio Grande do Sul, conectando os roteiros rurais de São João do Sul à bacia do Rio Mampituba.",
+      "googleQuery": "Balneário Barrinha & Foz do Rio Taíta, São João do Sul - SC"
     }
   ]
 };

@@ -36,7 +36,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 3371-8364 (Evandro ou Andressa)",
       contatoLabel: "facebook.com/casarux",
       contatoUrl: "https://www.facebook.com/casarux",
-      googleQuery: "-26.53617,-49.14234",
+      googleQuery: "Casa Rux, R. Erwin Rux, 663 - Rio da Luz, Jaraguá do Sul - SC",
       sceneId: "casa_rux_05"
     },
     {
@@ -57,7 +57,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99955-6934 (Angela)",
       contatoLabel: "facebook.com/schroeder.platz",
       contatoUrl: "https://www.facebook.com/schroeder.platz",
-      googleQuery: "-26.5384678,-49.1486893",
+      googleQuery: "Schroeder Platz, R. Eurico Duwe, 1194 - Rio da Luz, Jaraguá do Sul - SC",
       sceneId: "schroeder_platz_03"
     },
     {
@@ -76,7 +76,7 @@ window.ROTA_LUMIAR_DATA = {
       atendimento: "Mediante agendamento",
       endereco: "R. Erwin Rux, 1579 – Rio da Luz, Jaraguá do Sul",
       telefone: "(47) 99638-7414 (Rafael) ou (47) 99739-1532 (Graciele)",
-      googleQuery: "R. Erwin Rux, 1579 - Rio da Luz, Jaraguá do Sul - SC"
+      googleQuery: "Berghaus, R. Erwin Rux, 1579 - Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 4,
@@ -94,7 +94,7 @@ window.ROTA_LUMIAR_DATA = {
       atendimento: "Mediante agendamento",
       endereco: "R. Eurico Duwe, 2478 – Rio da Luz, Jaraguá do Sul",
       telefone: "(47) 99628-2699 (Gielead)",
-      googleQuery: "R. Eurico Duwe, 2478 - Rio da Luz, Jaraguá do Sul - SC"
+      googleQuery: "Gielead Siewerdt, R. Eurico Duwe, 2478 - Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 5,
@@ -115,7 +115,7 @@ window.ROTA_LUMIAR_DATA = {
       contatoLabel: "facebook.com/Ass-Rec-Cult-Rio-da-Luz-Salão-Barg-1938011263099645",
       contatoUrl: "https://www.facebook.com/Ass-Rec-Cult-Rio-da-Luz-Sal%C3%A3o-Barg-1938011263099645",
       email: "salaobarg@gmail.com",
-      googleQuery: "Salão Barg R. Eurico Duwe, 1709 Rio da Luz Jaraguá do Sul"
+      googleQuery: "Salão Barg, R. Eurico Duwe - Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 6,
@@ -136,7 +136,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 3376-0465 (Alcir)",
       contatoLabel: "facebook.com/pesquepaguealcir",
       contatoUrl: "https://www.facebook.com/pesquepaguealcir",
-      googleQuery: "Pesque-Pague do Alcir R. Eurico Duwe, 3230 Jaraguá do Sul"
+      googleQuery: "Pesque-Pague do Alcir, R. Eurico Duwe, 3230 - Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 7,
@@ -157,7 +157,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99956-0016 (Rosimar)",
       contatoLabel: "facebook.com/Pesqueepaguedobele",
       contatoUrl: "https://www.facebook.com/Pesqueepaguedobele",
-      googleQuery: "Pesque-Pague Recanto dos Amigos R. Ricardo Fritzke, 1580 Jaraguá do Sul"
+      googleQuery: "Pesque-Pague Recanto dos Amigos, Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 8,
@@ -177,7 +177,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99971-2567 (Nilson)",
       contatoLabel: "facebook.com/Sociedade-Guarany-Rio-da-Luz-304988603500786",
       contatoUrl: "https://www.facebook.com/Sociedade-Guarany-Rio-da-Luz-304988603500786",
-      googleQuery: "Sociedade Guarany Rio da Luz Jaraguá do Sul"
+      googleQuery: "Sociedade Esportiva e Recreativa Guarany, Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 9,
@@ -197,7 +197,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99917-6542 (Tatiane)",
       contatoLabel: "facebook.com/gartenfluss",
       contatoUrl: "https://www.facebook.com/gartenfluss",
-      googleQuery: "Garten Fluss R. Eurico Duwe, 8386 Jaraguá do Sul"
+      googleQuery: "Garten Fluss, R. Eurico Duwe, 8386 - Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 10,
@@ -217,7 +217,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99928-5991 (Johny)",
       contatoLabel: "facebook.com/FestaEstadualdoColono",
       contatoUrl: "https://www.facebook.com/FestaEstadualdoColono",
-      googleQuery: "Sociedade Centenário R. Eurico Duwe, 6755 Jaraguá do Sul"
+      googleQuery: "Sociedade Centenário, R. Eurico Duwe, 6755 - Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 11,
@@ -253,7 +253,7 @@ window.ROTA_LUMIAR_DATA = {
       atendimento: "Mediante reserva",
       endereco: "Tifa Macuco Pequeno (JGS-491), 5675 – Rio da Luz Vitória, Jaraguá do Sul",
       telefone: "(47) 99263-9677 (Denis)",
-      googleQuery: "Cantinho na Montanha JGS-491, 5675 Jaraguá do Sul"
+      googleQuery: "Sítio Cantinho da Montanha, Rio da Luz Vitória, Jaraguá do Sul - SC"
     },
     {
       num: 13,
@@ -273,7 +273,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99673-3638 (Sido)",
       contatoLabel: "facebook.com/pages/Soc-Rec-Vitória-Rio-da-Luz/233733776828695",
       contatoUrl: "https://www.facebook.com/pages/Soc-Rec-Vit%C3%B3ria-Rio-da-Luz/233733776828695",
-      googleQuery: "Salão Vitória JGS-489 Rio da Luz Jaraguá do Sul"
+      googleQuery: "Sociedade Recreativa Vitória, Rio da Luz, Jaraguá do Sul - SC"
     },
     {
       num: 14,
@@ -311,7 +311,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99683-7043 ou 3387-3383 (Rogério ou Adriana)",
       contatoLabel: "facebook.com/casasiewert",
       contatoUrl: "https://www.facebook.com/casasiewert",
-      googleQuery: "Casa Siewert R. Testo Alto Pomerode SC"
+      googleQuery: "Casa Siewert, R. Testo Alto - Testo Alto, Pomerode - SC"
     },
     {
       num: 16,
@@ -410,7 +410,7 @@ window.ROTA_LUMIAR_DATA = {
       atendimento: "Consulte o calendário de eventos",
       endereco: "R. Carlos Belz, 1401 – Testo Alto, Pomerode",
       telefone: "(47) 99170-0035 (Marcelo)",
-      googleQuery: "Clube Belz R. Carlos Belz, 1401 Pomerode SC"
+      googleQuery: "Clube de Caça e Tiro Alto Rio do Testo (Clube Belz), Testo Alto, Pomerode - SC"
     },
     {
       num: 21,
@@ -470,7 +470,7 @@ window.ROTA_LUMIAR_DATA = {
       telefone: "(47) 99214-9933 (Guiomar)",
       contatoLabel: "facebook.com/Currywurstpomerode",
       contatoUrl: "https://www.facebook.com/Currywurstpomerode",
-      googleQuery: "Currywurst R. Testo Alto, 2065 Pomerode SC"
+      googleQuery: "Currywurst Restaurante e Choperia, Testo Alto, Pomerode - SC"
     },
     {
       num: 24,

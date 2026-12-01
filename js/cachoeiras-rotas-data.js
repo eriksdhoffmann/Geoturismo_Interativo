@@ -137,7 +137,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Ponto (P1)",
       "endereco": "Morro Grande - SC • Altitude: 413 m",
       "atendimento": "Cachoeiras de Morro Grande (P1)",
-      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P1). • Altitude: 413 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P1). • Altitude: 413 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Rio Pilão, Morro Grande - SC"
     },
     {
       "name": "Cachoeira da Pedra Branca",
@@ -161,7 +162,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Ponto (P2)",
       "endereco": "Morro Grande - SC • Altitude: 178 m",
       "atendimento": "Cachoeiras de Morro Grande (P2)",
-      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P2). • Altitude: 178 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P2). • Altitude: 178 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira da Pedra Branca, Nova Roma, Morro Grande - SC"
     },
     {
       "name": "Cachoeira do Arco-Íris",
@@ -185,7 +187,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Ponto (P3)",
       "endereco": "Morro Grande - SC • Altitude: 215 m",
       "atendimento": "Cachoeiras de Morro Grande (P3)",
-      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P3). • Altitude: 215 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P3). • Altitude: 215 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Arco-Íris, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Cachoeira do Bizungo",
@@ -209,7 +212,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Ponto (P4)",
       "endereco": "Morro Grande - SC • Altitude: 261 m",
       "atendimento": "Cachoeiras de Morro Grande (P4)",
-      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P4). • Altitude: 261 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P4). • Altitude: 261 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Bizungo, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Cachoeira Toca do Tatu",
@@ -233,7 +237,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Ponto (P5)",
       "endereco": "Morro Grande - SC • Altitude: 231 m",
       "atendimento": "Cachoeiras de Morro Grande (P5)",
-      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P5). • Altitude: 231 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Cachoeiras de Morro Grande em Morro Grande (P5). • Altitude: 231 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira Toca do Tatu, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Acesso à Trilha 1 (Cachoeiras MG)",
@@ -257,7 +262,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Trilha",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Nova Roma, Morro Grande - SC"
     },
     {
       "name": "Acesso à Trilha 2 (Cachoeiras MG)",
@@ -281,7 +287,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Trilha",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Nova Roma, Morro Grande - SC"
     },
     {
       "name": "Início da Trilha — Cachoeira da Pedra Branca",
@@ -305,7 +312,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Trilha",
       "endereco": "Morro Grande - SC • Altitude: 186 m",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande. • Altitude: 186 m"
+      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande. • Altitude: 186 m",
+      "googleQuery": "Cachoeira da Pedra Branca, Nova Roma, Morro Grande - SC"
     },
     {
       "name": "Início da Trilha — Cachoeira do Bizungo",
@@ -329,7 +337,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Trilha",
       "endereco": "Morro Grande - SC • Altitude: 302 m",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande. • Altitude: 302 m"
+      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande. • Altitude: 302 m",
+      "googleQuery": "Cachoeira do Bizungo, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Início da Trilha — Cachoeira do Rio Pilão",
@@ -353,7 +362,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Trilha",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Cachoeira do Rio Pilão, Morro Grande - SC"
     },
     {
       "name": "Início do Roteiro — Cachoeiras de Morro Grande",
@@ -377,7 +387,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Inicio do Roteiro",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Centro, Morro Grande - SC"
     },
     {
       "name": "Estacionamento (Cachoeiras MG)",
@@ -401,7 +412,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Estacionamento",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Centro, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Bizungo",
@@ -425,7 +437,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Estacionamento",
       "endereco": "Morro Grande - SC • Altitude: 231 m",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Cachoeira do Bizungo, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Cachoeira da Pedra Branca",
@@ -449,7 +462,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Estacionamento",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Cachoeira da Pedra Branca, Nova Roma, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Cachoeira do Tatu",
@@ -473,7 +487,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Estacionamento",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Cachoeira Toca do Tatu, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Pousada Longaretti",
@@ -497,7 +512,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Cachoeiras de Morro Grande • Estacionamento",
       "endereco": "Morro Grande - SC",
       "atendimento": "Cachoeiras de Morro Grande",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Cachoeiras de Morro Grande em Morro Grande.",
+      "googleQuery": "Pousada e Restaurante Longaretti, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Pórtico de Timbé do Sul",
@@ -521,7 +537,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Inicio do Roteiro (P0)",
       "endereco": "Timbé do Sul - SC • Altitude: 111 m",
       "atendimento": "Rocinha – Serra Velha (P0)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P0). • Altitude: 111 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P0). • Altitude: 111 m",
+      "googleQuery": "Pórtico de Timbé do Sul, Timbé do Sul - SC"
     },
     {
       "name": "Portal do Palmiro",
@@ -545,7 +562,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Ponto (P1)",
       "endereco": "Timbé do Sul - SC • Altitude: 364 m",
       "atendimento": "Rocinha – Serra Velha (P1)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P1). • Altitude: 364 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P1). • Altitude: 364 m",
+      "googleQuery": "Portal do Palmiro, Rocinha, Timbé do Sul - SC"
     },
     {
       "name": "Poço do Caixão",
@@ -569,7 +587,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Ponto (P2)",
       "endereco": "Timbé do Sul - SC • Altitude: 169 m",
       "atendimento": "Rocinha – Serra Velha (P2)",
-      "description": "Atrativo hídrico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P2). • Altitude: 169 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P2). • Altitude: 169 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Poço do Caixão, Timbé do Sul - SC"
     },
     {
       "name": "Cachoeira da Cortina",
@@ -593,7 +612,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Ponto (P3)",
       "endereco": "Timbé do Sul - SC • Altitude: 368 m",
       "atendimento": "Rocinha – Serra Velha (P3)",
-      "description": "Atrativo hídrico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P3). • Altitude: 368 m Integrado às geotrilhas de cachoeiras da Serra Geral. Foto aérea 360° disponível para navegação imersiva!"
+      "description": "Atrativo hídrico do georroteiro Rocinha – Serra Velha em Timbé do Sul (P3). • Altitude: 368 m Integrado às geotrilhas de cachoeiras da Serra Geral. Foto aérea 360° disponível para navegação imersiva!",
+      "googleQuery": "Cachoeira da Cortina, Timbé do Sul - SC"
     },
     {
       "name": "Início da Trilha — Cachoeira da Cortina",
@@ -617,7 +637,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Trilha",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Rocinha – Serra Velha",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Rocinha – Serra Velha em Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Rocinha – Serra Velha em Timbé do Sul.",
+      "googleQuery": "Cachoeira da Cortina, Timbé do Sul - SC"
     },
     {
       "name": "Início da Trilha — Portal do Palmiro",
@@ -641,7 +662,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Trilha",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Rocinha – Serra Velha",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Rocinha – Serra Velha em Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Rocinha – Serra Velha em Timbé do Sul.",
+      "googleQuery": "Portal do Palmiro, Timbé do Sul - SC"
     },
     {
       "name": "Casa do Sr. Valdevino",
@@ -665,7 +687,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Estacionamento",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Rocinha – Serra Velha",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Rocinha – Serra Velha em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Rocinha – Serra Velha em Timbé do Sul.",
+      "googleQuery": "Serra Velha, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento — Cachoeira da Cortina",
@@ -689,7 +712,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Estacionamento",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Rocinha – Serra Velha",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Rocinha – Serra Velha em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Rocinha – Serra Velha em Timbé do Sul.",
+      "googleQuery": "Cachoeira da Cortina, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento — Poço do Caixão",
@@ -713,7 +737,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Rocinha – Serra Velha • Estacionamento",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Rocinha – Serra Velha",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Rocinha – Serra Velha em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Rocinha – Serra Velha em Timbé do Sul.",
+      "googleQuery": "Poço do Caixão, Timbé do Sul - SC"
     },
     {
       "name": "Pórtico de Timbé do Sul",
@@ -737,7 +762,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Inicio do Roteiro (P0)",
       "endereco": "Timbé do Sul - SC • Altitude: 111 m",
       "atendimento": "Figueira – Fortuna (P0)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Figueira – Fortuna em Timbé do Sul (P0). • Altitude: 111 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Figueira – Fortuna em Timbé do Sul (P0). • Altitude: 111 m",
+      "googleQuery": "Pórtico de Timbé do Sul, Timbé do Sul - SC"
     },
     {
       "name": "Cachoeira do Gavião Tesoura",
@@ -761,7 +787,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Ponto (P1)",
       "endereco": "Timbé do Sul - SC • Altitude: 359 m",
       "atendimento": "Figueira – Fortuna (P1)",
-      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P1). • Altitude: 359 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P1). • Altitude: 359 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Gavião Tesoura, Timbé do Sul - SC"
     },
     {
       "name": "Cascata do Padre",
@@ -785,7 +812,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Ponto (P2)",
       "endereco": "Timbé do Sul - SC • Altitude: 310 m",
       "atendimento": "Figueira – Fortuna (P2)",
-      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P2). • Altitude: 310 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P2). • Altitude: 310 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cascata do Padre, Rio Fortuna, Timbé do Sul - SC"
     },
     {
       "name": "Poço do Violão",
@@ -809,7 +837,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Ponto (P3)",
       "endereco": "Timbé do Sul - SC • Altitude: 195 m",
       "atendimento": "Figueira – Fortuna (P3)",
-      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P3). • Altitude: 195 m Integrado às geotrilhas de cachoeiras da Serra Geral. Foto aérea 360° disponível para navegação imersiva!"
+      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P3). • Altitude: 195 m Integrado às geotrilhas de cachoeiras da Serra Geral. Foto aérea 360° disponível para navegação imersiva!",
+      "googleQuery": "Poço do Violão, Timbé do Sul - SC"
     },
     {
       "name": "Cachoeira Véu de Noiva",
@@ -833,7 +862,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Ponto (P4)",
       "endereco": "Timbé do Sul - SC • Altitude: 210 m",
       "atendimento": "Figueira – Fortuna (P4)",
-      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P4). • Altitude: 210 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Figueira – Fortuna em Timbé do Sul (P4). • Altitude: 210 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira Véu de Noiva, Timbé do Sul - SC"
     },
     {
       "name": "Início da Trilha — Cascata do Padre",
@@ -857,7 +887,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Trilha",
       "endereco": "Timbé do Sul - SC • Altitude: 241 m",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Figueira – Fortuna em Timbé do Sul. • Altitude: 241 m"
+      "description": "Ponto de acesso ou início de trilha do georroteiro Figueira – Fortuna em Timbé do Sul. • Altitude: 241 m",
+      "googleQuery": "Cascata do Padre, Timbé do Sul - SC"
     },
     {
       "name": "Início da Trilha — Rio Fortuna",
@@ -881,7 +912,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Trilha",
       "endereco": "Timbé do Sul - SC • Altitude: 278 m",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Figueira – Fortuna em Timbé do Sul. • Altitude: 278 m"
+      "description": "Ponto de acesso ou início de trilha do georroteiro Figueira – Fortuna em Timbé do Sul. • Altitude: 278 m",
+      "googleQuery": "Rio Fortuna, Timbé do Sul - SC"
     },
     {
       "name": "Trilha Poço do Violão",
@@ -905,7 +937,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Trilha",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Figueira – Fortuna em Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Figueira – Fortuna em Timbé do Sul.",
+      "googleQuery": "Poço do Violão, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento Cascata do Padre",
@@ -929,7 +962,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Estacionamento",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul.",
+      "googleQuery": "Cascata do Padre, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento Gavião Tesoura",
@@ -953,7 +987,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Estacionamento",
       "endereco": "Timbé do Sul - SC • Altitude: 288 m",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul.",
+      "googleQuery": "Cachoeira do Gavião Tesoura, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento — Poço do Violão",
@@ -977,7 +1012,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Estacionamento",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul.",
+      "googleQuery": "Poço do Violão, Timbé do Sul - SC"
     },
     {
       "name": "Monumento",
@@ -1001,7 +1037,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Pontos na Estrada",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul.",
+      "googleQuery": "Praça Central, Timbé do Sul - SC"
     },
     {
       "name": "Restaurante Rural Caminho dos Tropeiros",
@@ -1025,7 +1062,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Figueira – Fortuna • Pontos na Estrada",
       "endereco": "Timbé do Sul - SC",
       "atendimento": "Figueira – Fortuna",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Figueira – Fortuna em Timbé do Sul.",
+      "googleQuery": "Restaurante Rural Caminho dos Tropeiros, Timbé do Sul - SC"
     },
     {
       "name": "Museu da Terra e da Cultura de Morro Grande",
@@ -1049,7 +1087,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Inicio do Roteiro (P0)",
       "endereco": "Morro Grande - SC • Altitude: 84 m",
       "atendimento": "Três Barras (P0)",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Três Barras em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Três Barras em Morro Grande.",
+      "googleQuery": "Museu da Terra e da Cultura, Morro Grande - SC"
     },
     {
       "name": "Início da Trilha (P1)",
@@ -1073,7 +1112,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Ponto (P1)",
       "endereco": "Morro Grande - SC • Altitude: 246 m",
       "atendimento": "Três Barras (P1)",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Três Barras em Morro Grande. • Altitude: 246 m"
+      "description": "Ponto de acesso ou início de trilha do georroteiro Três Barras em Morro Grande. • Altitude: 246 m",
+      "googleQuery": "Três Barras, Morro Grande - SC"
     },
     {
       "name": "Contato de Depósitos",
@@ -1097,7 +1137,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Ponto (P2)",
       "endereco": "Morro Grande - SC • Altitude: 261 m",
       "atendimento": "Três Barras (P2)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P2). • Altitude: 261 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P2). • Altitude: 261 m",
+      "googleQuery": "Três Barras, Morro Grande - SC"
     },
     {
       "name": "Canal Entrelaçado",
@@ -1121,7 +1162,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Ponto (P3)",
       "endereco": "Morro Grande - SC • Altitude: 285 m",
       "atendimento": "Três Barras (P3)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P3). • Altitude: 285 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P3). • Altitude: 285 m",
+      "googleQuery": "Três Barras, Morro Grande - SC"
     },
     {
       "name": "Paleotoca das Três Barras",
@@ -1145,7 +1187,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Ponto (P4)",
       "endereco": "Morro Grande - SC • Altitude: 305 m",
       "atendimento": "Três Barras (P4)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P4). • Altitude: 305 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P4). • Altitude: 305 m",
+      "googleQuery": "Paleotoca das Três Barras, Morro Grande - SC"
     },
     {
       "name": "Mirante da Paleotoca",
@@ -1169,7 +1212,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Ponto (P5)",
       "endereco": "Morro Grande - SC • Altitude: 343 m",
       "atendimento": "Três Barras (P5)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P5). • Altitude: 343 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Três Barras em Morro Grande (P5). • Altitude: 343 m",
+      "googleQuery": "Paleotoca das Três Barras, Morro Grande - SC"
     },
     {
       "name": "Queda do Risco",
@@ -1193,7 +1237,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Ponto (P6)",
       "endereco": "Morro Grande - SC • Altitude: 432 m",
       "atendimento": "Três Barras (P6)",
-      "description": "Atrativo hídrico do georroteiro Três Barras em Morro Grande (P6). • Altitude: 432 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Três Barras em Morro Grande (P6). • Altitude: 432 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Queda do Risco, Três Barras, Morro Grande - SC"
     },
     {
       "name": "Início da Trilha das Três Barras",
@@ -1217,7 +1262,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Trilha",
       "endereco": "Morro Grande - SC",
       "atendimento": "Três Barras",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Três Barras em Morro Grande."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Três Barras em Morro Grande.",
+      "googleQuery": "Três Barras, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Três Barras",
@@ -1241,7 +1287,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Três Barras • Estacionamento",
       "endereco": "Morro Grande - SC",
       "atendimento": "Três Barras",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Três Barras em Morro Grande."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Três Barras em Morro Grande.",
+      "googleQuery": "Três Barras, Morro Grande - SC"
     },
     {
       "name": "Museu da Terra e da Cultura de Morro Grande",
@@ -1265,7 +1312,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P1)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 84 m",
       "atendimento": "Roteiro Intermunicipal (P1)",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Museu da Terra e da Cultura, Morro Grande - SC"
     },
     {
       "name": "Morro da Rampa (Mirante)",
@@ -1289,7 +1337,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P2)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal (P2)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P2)."
+      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P2).",
+      "googleQuery": "Morro da Rampa, Morro Grande - SC"
     },
     {
       "name": "Cachoeiras do Rio Saltinho",
@@ -1313,7 +1362,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P3)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 69 m",
       "atendimento": "Roteiro Intermunicipal (P3)",
-      "description": "Atrativo hídrico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P3). • Altitude: 69 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P3). • Altitude: 69 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Saltinho, Morro Grande - SC"
     },
     {
       "name": "Alambique Macarini",
@@ -1337,7 +1387,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P4)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 109 m",
       "atendimento": "Roteiro Intermunicipal (P4)",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Alambique Macarini, Morro Grande - SC"
     },
     {
       "name": "Morro da Gurita",
@@ -1361,7 +1412,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P5)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 324 m",
       "atendimento": "Roteiro Intermunicipal (P5)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P5). • Altitude: 324 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P5). • Altitude: 324 m",
+      "googleQuery": "Morro da Gurita, Timbé do Sul - SC"
     },
     {
       "name": "Pórtico de Timbé do Sul",
@@ -1385,7 +1437,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Panoramico (P5)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 110 m",
       "atendimento": "Roteiro Intermunicipal (P5)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P5). • Altitude: 110 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P5). • Altitude: 110 m",
+      "googleQuery": "Pórtico de Timbé do Sul, Timbé do Sul - SC"
     },
     {
       "name": "Fenda da Raia",
@@ -1409,7 +1462,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P6)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 271 m",
       "atendimento": "Roteiro Intermunicipal (P6)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P6). • Altitude: 271 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P6). • Altitude: 271 m",
+      "googleQuery": "Fenda da Raia, Timbé do Sul - SC"
     },
     {
       "name": "Cachoeira do Rio do Salto 1",
@@ -1433,7 +1487,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P7)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 106 m",
       "atendimento": "Roteiro Intermunicipal (P7)",
-      "description": "Atrativo hídrico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P7). • Altitude: 106 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P7). • Altitude: 106 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Rio do Salto, Timbé do Sul - SC"
     },
     {
       "name": "Cachoeira do Rio do Salto 2",
@@ -1457,7 +1512,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P7)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 97 m",
       "atendimento": "Roteiro Intermunicipal (P7)",
-      "description": "Atrativo hídrico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P7). • Altitude: 97 m Integrado às geotrilhas de cachoeiras da Serra Geral."
+      "description": "Atrativo hídrico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P7). • Altitude: 97 m Integrado às geotrilhas de cachoeiras da Serra Geral.",
+      "googleQuery": "Cachoeira do Rio do Salto, Timbé do Sul - SC"
     },
     {
       "name": "Paredão da Areia Branca",
@@ -1481,7 +1537,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Ponto (P8)",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC • Altitude: 245 m",
       "atendimento": "Roteiro Intermunicipal (P8)",
-      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P8). • Altitude: 245 m"
+      "description": "Ponto geológico/geomorfológico do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul (P8). • Altitude: 245 m",
+      "googleQuery": "Paredão da Areia Branca, Timbé do Sul - SC"
     },
     {
       "name": "Início da Trilha — Fenda da Raia",
@@ -1505,7 +1562,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Trilha",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Fenda da Raia, Timbé do Sul - SC"
     },
     {
       "name": "Início da Trilha — Morro da Rampa (P2)",
@@ -1529,7 +1587,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Trilha",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Morro da Rampa, Morro Grande - SC"
     },
     {
       "name": "Início da Trilha — Rio do Salto",
@@ -1553,7 +1612,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Trilha",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Cachoeira do Rio do Salto, Timbé do Sul - SC"
     },
     {
       "name": "Início do Roteiro (Intermunicipal)",
@@ -1577,7 +1637,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Inicio do Roteiro",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Centro, Morro Grande - SC"
     },
     {
       "name": "Início do Roteiro (Intermunicipal)",
@@ -1601,7 +1662,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Inicio do Roteiro",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Centro, Morro Grande - SC"
     },
     {
       "name": "Trilha Paredão",
@@ -1625,7 +1687,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Trilha",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de acesso ou início de trilha do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Paredão da Areia Branca, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento Morro da Rampa",
@@ -1649,7 +1712,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Estacionamento",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Morro da Rampa, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Paredão",
@@ -1673,7 +1737,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Estacionamento",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Paredão da Areia Branca, Timbé do Sul - SC"
     },
     {
       "name": "Estacionamento Pousada",
@@ -1697,7 +1762,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Estacionamento",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Pousada e Restaurante Saltinho, Morro Grande - SC"
     },
     {
       "name": "Estacionamento Saltinho 1",
@@ -1721,7 +1787,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Estacionamento",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Cachoeira do Saltinho, Morro Grande - SC"
     },
     {
       "name": "Estacionamento — Rio do Salto",
@@ -1745,7 +1812,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Estacionamento",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Cachoeira do Rio do Salto, Timbé do Sul - SC"
     },
     {
       "name": "Início da Estrada Rural — Fenda da Raia",
@@ -1769,7 +1837,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Estacionamento",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Fenda da Raia, Timbé do Sul - SC"
     },
     {
       "name": "Pousada e Restaurante Saltinho",
@@ -1793,7 +1862,8 @@ window.ROTA_LUMIAR_DATA = {
       "trilha": "Roteiro Intermunicipal • Trilha",
       "endereco": "Morro Grande ↔ Timbé do Sul - SC",
       "atendimento": "Roteiro Intermunicipal",
-      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul."
+      "description": "Ponto de apoio e estacionamento para acesso às cachoeiras do georroteiro Roteiro Intermunicipal em Morro Grande ↔ Timbé do Sul.",
+      "googleQuery": "Pousada e Restaurante Saltinho, Morro Grande - SC"
     }
   ]
 };

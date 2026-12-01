@@ -29,8 +29,8 @@ window.TOUR_SC_DATA = {
       coordinates: { lat: -28.8763335, lng: -49.8943515 },
       headingOffsetDeg: 350,
       address: "Estrada Geral da Rocinha • Timbé do Sul - SC",
-      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=-28.8763335,-49.8943515",
-      googleDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=-28.8763335,-49.8943515",
+      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Po%C3%A7o+do+Viol%C3%A3o%2C+Timb%C3%A9+do+Sul+-+SC",
+      googleDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=Po%C3%A7o+do+Viol%C3%A3o%2C+Timb%C3%A9+do+Sul+-+SC",
       initialView: { pitch: -16, yaw: 6, hfov: 100 },
       customPanoramaUrl: "assets/panoramas/timbe360/poco_violao.jpg",
       thumbPhoto: "assets/panoramas/timbe360/thumb_poco_violao.jpg",
@@ -76,7 +76,7 @@ window.TOUR_SC_DATA = {
             "O contorno em forma de violão fica ainda mais evidente em perspectiva aérea 360° sobre a ilha de pedra e a prainha de cascalho logo abaixo do drone!",
           image: "assets/fotos/timbe/static_poco_violao.jpg",
           imageCaption: "Vista aérea do Poço do Violão no curso do Rio Rocinha, Timbé do Sul - SC.",
-          externalLink: "https://www.google.com/maps/search/?api=1&query=-28.8763335,-49.8943515",
+          externalLink: "https://www.google.com/maps/search/?api=1&query=Po%C3%A7o+do+Viol%C3%A3o%2C+Timb%C3%A9+do+Sul+-+SC",
           externalLinkLabel: "🗺️ Ver Poço do Violão no Google Maps ↗"
         },
         {
@@ -98,7 +98,7 @@ window.TOUR_SC_DATA = {
             "Seguindo vale acima pelo cânion florestado à sua frente (use o portal circular 360°), o voo leva diretamente até a Cachoeira da Cortina, um salto de 52 metros!",
           image: "assets/fotos/timbe/vale_rocinha_timbe.jpg",
           imageCaption: "Vale rural da Rocinha e encostas da Serra Geral em Timbé do Sul - SC.",
-          externalLink: "https://www.google.com/maps/dir/?api=1&destination=-28.8763335,-49.8943515",
+          externalLink: "https://www.google.com/maps/dir/?api=1&destination=Po%C3%A7o+do+Viol%C3%A3o%2C+Timb%C3%A9+do+Sul+-+SC",
           externalLinkLabel: "🚗 Traçar rota até o Poço do Violão ↗"
         }
       ]
@@ -115,8 +115,8 @@ window.TOUR_SC_DATA = {
       coordinates: { lat: -28.829348, lng: -49.915734 },
       headingOffsetDeg: 90,
       address: "Localidade Serra Velha (via Bar do Nei) • Timbé do Sul - SC",
-      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=-28.829348,-49.915734",
-      googleDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=-28.829348,-49.915734",
+      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Cachoeira+da+Cortina%2C+Timb%C3%A9+do+Sul+-+SC",
+      googleDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=Cachoeira+da+Cortina%2C+Timb%C3%A9+do+Sul+-+SC",
       initialView: { pitch: -24, yaw: -72, hfov: 98 },
       customPanoramaUrl: "assets/panoramas/timbe360/cachoeira_cortina.jpg",
       thumbPhoto: "assets/panoramas/timbe360/thumb_cachoeira_cortina.jpg",
@@ -162,7 +162,7 @@ window.TOUR_SC_DATA = {
             "Seu nome deve-se exatamente ao efeito de cortina formado pela queda livre, permitindo admirar a água descendo em véu contínuo sobre a rocha vulcânica!",
           image: "assets/fotos/timbe/static_cachoeira_cortina.jpg",
           imageCaption: "Salto de 52 metros da Cachoeira da Cortina, em Timbé do Sul - SC.",
-          externalLink: "https://www.google.com/maps/search/?api=1&query=-28.829348,-49.915734",
+          externalLink: "https://www.google.com/maps/search/?api=1&query=Cachoeira+da+Cortina%2C+Timb%C3%A9+do+Sul+-+SC",
           externalLinkLabel: "🗺️ Ver Cachoeira da Cortina no Google Maps ↗"
         },
         {
@@ -184,7 +184,7 @@ window.TOUR_SC_DATA = {
             "Essa mesma arquitetura geológica da escarpa é responsável por alguns dos maiores cânions do Brasil logo ao sul, no Parque Nacional dos Aparados da Serra e da Serra Geral.",
           image: "assets/fotos/timbe/geologia_serra_geral.jpg",
           imageCaption: "Detalhe do paredão vulcânico estratificado junto à Cachoeira da Cortina.",
-          externalLink: "https://www.google.com/maps/dir/?api=1&destination=-28.829348,-49.915734",
+          externalLink: "https://www.google.com/maps/dir/?api=1&destination=Cachoeira+da+Cortina%2C+Timb%C3%A9+do+Sul+-+SC",
           externalLinkLabel: "🚗 Traçar rota até a Serra Velha / Cortina ↗"
         }
       ]
