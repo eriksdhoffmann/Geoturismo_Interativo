@@ -12,3 +12,7 @@ Imagem Drone 360/JDS_360_06.jpg
 Imagem Drone 360/JDS_360_08.jpg
 Imagem Drone 360/JDS_360_09.jpg
 Imagem Drone 360/JDS_360_10.jpg
+
+# Dados-fonte brutos (IBGE/OSM) - grandes, regeneraveis com scripts/
+dados_fonte/
+scripts/_muns.json
