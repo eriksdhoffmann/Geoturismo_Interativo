@@ -1893,7 +1893,30 @@
     return Math.sqrt(bestSq);
   }
 
-  function recessScInsideMun(rings, bbox) {
+  function sampleMunBaseY(rings, bbox) {
+    if (!state.topMesh || !bbox) return 0.1175;
+    const geom = state.topMesh.geometry;
+    const pos = geom.attributes.position.array;
+    const uvs = geom.attributes.uv ? geom.attributes.uv.array : null;
+    if (!uvs) return 0.1175;
+    const [u0, v0, u1, v1] = bbox;
+    const ys = [];
+    const vTmp = new THREE.Vector3();
+    const count = geom.attributes.position.count;
+    for (let i = 0; i < count; i++) {
+      const u = uvs[i * 2], v = uvs[i * 2 + 1];
+      if (u < u0 || u > u1 || v < v0 || v > v1) continue;
+      if (rings && !isPointInRingsUV(u, v, rings, bbox)) continue;
+      vTmp.set(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]).applyMatrix4(state.topMesh.matrixWorld);
+      if (vTmp.y >= 0.115) ys.push(vTmp.y);
+    }
+    if (!ys.length) return 0.1175;
+    ys.sort((a, b) => a - b);
+    const p10 = ys[Math.floor(ys.length * 0.10)];
+    return Math.max(0.1175, p10 - 0.0005);
+  }
+
+  function recessScInsideMun(rings, bbox, targetWorldY) {
     const useRings = rings || state.itajaiRingsUV;
     const useBbox = bbox || state.itajaiBboxUV;
     if (!state.topMesh || itajaiState.savedScZ || !useBbox || !useRings) return;
@@ -1902,10 +1925,11 @@
     const uvs = geom.attributes.uv ? geom.attributes.uv.array : null;
     if (!uvs) return;
     const [u0, v0, u1, v1] = useBbox;
-    const apronOut = 0.028;
-    const flatMargin = 0.0045;
+    const apronOut = targetWorldY != null ? 0.008 : 0.028;
+    const flatMargin = targetWorldY != null ? 0.002 : 0.0045;
     const saved = [];
-    const targetLocalZ = 0.0942; // world_y = 0.11775 (nível costeiro limpo, sem paredões)
+    const wy = targetWorldY != null ? targetWorldY : 0.11775;
+    const targetLocalZ = state.topMesh.worldToLocal(new THREE.Vector3(0, wy, 0)).z; // world_y = 0.11775 (nível costeiro limpo, sem paredões)
     const count = geom.attributes.position.count;
     for (let i = 0; i < count; i++) {
       const u = uvs[i * 2], v = uvs[i * 2 + 1];
@@ -2508,7 +2532,7 @@
           const sx = wSC / Math.max(1e-4, glbSpanX);
           const sz = hSC / Math.max(1e-4, glbSpanZ);
           const sy = 0.5 * (sx + sz);
-          baseY = Math.max(0.1175, pMid.y - 0.001);
+          baseY = sampleMunBaseY(mun.rings, mun.bboxUV);
           root.scale.set(sx, sy, sz);
           root.position.set(pMid.x, baseY, pMid.z);
         }
@@ -2569,7 +2593,7 @@
 
         scene.add(root);
         root.updateMatrixWorld(true);
-        recessScInsideMun(mun.rings, mun.bboxUV);
+        recessScInsideMun(mun.rings, mun.bboxUV, pl ? undefined : baseY);
 
         if (BSDF && BSDF.scMaskPngB64 && BSDF.scMaskBounds) {
           const mb = BSDF.scMaskBounds;
